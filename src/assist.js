@@ -1,0 +1,2 @@
+export const ASSISTANCE_MODES={assisted:{translation:true,furigana:true,guidance:true},standard:{translation:false,furigana:true,guidance:true},immersive:{translation:false,furigana:false,guidance:false}};
+export function applyAssistance(settings,mode){if(!Object.prototype.hasOwnProperty.call(ASSISTANCE_MODES,mode))return false;Object.assign(settings,ASSISTANCE_MODES[mode],{difficulty:mode});return true}

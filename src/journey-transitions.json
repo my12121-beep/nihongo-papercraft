@@ -1,0 +1,12 @@
+{
+  "status": "draft_needs_japanese_review",
+  "transitions": [
+    {"from":"tokyo","to":"kyoto","ja":"次は京都へ行きましょう。","zh":"接下来去京都吧。","detail_zh":"收好旅途用品，前往茶屋与老街，开始下一段旅程。"},
+    {"from":"kyoto","to":"osaka","ja":"次は大阪へ行きましょう。","zh":"接下来去大阪吧。","detail_zh":"离开茶屋，去商店街找一顿想吃的饭。"},
+    {"from":"osaka","to":"nara","ja":"次は奈良へ行きましょう。","zh":"接下来去奈良吧。","detail_zh":"走出热闹的街区，在公园附近寻找散步路线。"},
+    {"from":"nara","to":"hiroshima","ja":"次は広島へ行きましょう。","zh":"接下来去广岛吧。","detail_zh":"带上沿途的照片，前往下一座城市，留下旅行中的心意。"},
+    {"from":"hiroshima","to":"fukuoka","ja":"次は福岡へ行きましょう。","zh":"接下来去福冈吧。","detail_zh":"告别留言空间，去市场为朋友挑选一份礼物。"},
+    {"from":"fukuoka","to":"sapporo","ja":"次は札幌へ行きましょう。","zh":"接下来去札幌吧。","detail_zh":"寄出心意后，继续前往北方，留意沿途的天气。"},
+    {"from":"sapporo","to":"okinawa","ja":"次は沖縄へ行きましょう。","zh":"接下来去冲绳吧。","detail_zh":"整理好雪天的回忆，到海边小镇参加最后的旅行活动。"}
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "status": "original_algorithmic_draft_requires_listening_review",
+  "tracks": [
+    {
+      "region": "tokyo",
+      "map": "base",
+      "title": "车站晨光",
+      "bpm": 104,
+      "duration_seconds": 36.92,
+      "file": "tokyo-base.mp3",
+      "bytes": 222141,
+      "sha256": "b00071747d9b2867f960269d26e6f4a4d091dc02ba85ad9c77ae16a544eb8e5e",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "tokyo",
+      "map": "feature",
+      "title": "浅草纸灯",
+      "bpm": 92,
+      "duration_seconds": 41.74,
+      "file": "tokyo-feature.mp3",
+      "bytes": 251085,
+      "sha256": "a83dc7fb208783ddc496210a3f62362ab2c5aec2f69bd2b9cb4ad1087e8756a8",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "kyoto",
+      "map": "base",
+      "title": "茶屋微雨",
+      "bpm": 78,
+      "duration_seconds": 49.23,
+      "file": "kyoto-base.mp3",
+      "bytes": 296013,
+      "sha256": "60849470cfff55c78cdcf9de5da9bf3446f8df2ff1cfe658ab75de81b04dbfb0",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "kyoto",
+      "map": "feature",
+      "title": "花见小路",
+      "bpm": 74,
+      "duration_seconds": 51.89,
+      "file": "kyoto-feature.mp3",
+      "bytes": 311997,
+      "sha256": "c826a59f671832055955e6f6dbc7159a02b532bbe9e75c792799cdbd5dc19b19",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "osaka",
+      "map": "base",
+      "title": "商店街的步伐",
+      "bpm": 112,
+      "duration_seconds": 34.29,
+      "file": "osaka-base.mp3",
+      "bytes": 206301,
+      "sha256": "1c2b9c5c8fbbc1f8a41b415c5b894835a49e8f0fda2dc5bb8886486c12093b88",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "osaka",
+      "map": "feature",
+      "title": "河畔招牌",
+      "bpm": 108,
+      "duration_seconds": 35.56,
+      "file": "osaka-feature.mp3",
+      "bytes": 213933,
+      "sha256": "94af35af614b4e229eb7cf2375f1c3e45b2a5415b915c350cb487dcc6304c9d4",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "nara",
+      "map": "base",
+      "title": "林间小径",
+      "bpm": 82,
+      "duration_seconds": 46.83,
+      "file": "nara-base.mp3",
+      "bytes": 281613,
+      "sha256": "21a0a94da3d3867735db208aa031ab5dc08b496713c914b249a696eb3a50abc4",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "nara",
+      "map": "feature",
+      "title": "鹿与树影",
+      "bpm": 88,
+      "duration_seconds": 43.64,
+      "file": "nara-feature.mp3",
+      "bytes": 262461,
+      "sha256": "4a5dc73efadb167cec6a2582f1c6cdccbf61b7bb916db4462b88a3a9408243ec",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "hiroshima",
+      "map": "base",
+      "title": "电车与河",
+      "bpm": 84,
+      "duration_seconds": 45.71,
+      "file": "hiroshima-base.mp3",
+      "bytes": 274845,
+      "sha256": "beb47c6bfeb834c7ff95bfb97287bf7dd958992b92c208109d80c4983284c321",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "hiroshima",
+      "map": "feature",
+      "title": "河畔静思",
+      "bpm": 72,
+      "duration_seconds": 53.33,
+      "file": "hiroshima-feature.mp3",
+      "bytes": 320637,
+      "sha256": "e99e39afd742fa68f1ad8cd3af51343844b2f49782b8d56f01e516d3c6cea787",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "fukuoka",
+      "map": "base",
+      "title": "市场早安",
+      "bpm": 100,
+      "duration_seconds": 38.4,
+      "file": "fukuoka-base.mp3",
+      "bytes": 230925,
+      "sha256": "de4a0526421e4549f8d8efb7f2e97d05a89f70d92a06f60684f3d9a8254f18c3",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "fukuoka",
+      "map": "feature",
+      "title": "屋台灯火",
+      "bpm": 96,
+      "duration_seconds": 40.0,
+      "file": "fukuoka-feature.mp3",
+      "bytes": 240573,
+      "sha256": "8fbb39ec81cabb26685423a916e03fb7b945b83198ad24e2394e5655b5a1badb",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "sapporo",
+      "map": "base",
+      "title": "雪街缓行",
+      "bpm": 80,
+      "duration_seconds": 48.0,
+      "file": "sapporo-base.mp3",
+      "bytes": 288525,
+      "sha256": "26d0d485b46f2f96f163bd16ce10d0afd7ee197550958cd0f895d53656a1f600",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "sapporo",
+      "map": "feature",
+      "title": "公园雪光",
+      "bpm": 76,
+      "duration_seconds": 50.53,
+      "file": "sapporo-feature.mp3",
+      "bytes": 303789,
+      "sha256": "4fd6e963684ab05e1505cef06c2fbbadff1080244492e4f1823f58f03534f63c",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "okinawa",
+      "map": "base",
+      "title": "海风小镇",
+      "bpm": 98,
+      "duration_seconds": 39.18,
+      "file": "okinawa-base.mp3",
+      "bytes": 235677,
+      "sha256": "054efd19b580ba94b86048ea9314978e301c93bd12cb029faa3f83fc313de5cb",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    },
+    {
+      "region": "okinawa",
+      "map": "feature",
+      "title": "首里石道",
+      "bpm": 88,
+      "duration_seconds": 43.64,
+      "file": "okinawa-feature.mp3",
+      "bytes": 262461,
+      "sha256": "4ae4530d746ddbabf835db5d5d6fb06e1299c0f0de6d14358c8307b3dbef5bfe",
+      "status": "original_algorithmic_draft_requires_listening_review"
+    }
+  ]
+}

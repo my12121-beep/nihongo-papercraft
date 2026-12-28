@@ -1,0 +1,1244 @@
+{
+  "maps": [
+    {
+      "region": "tokyo",
+      "id": "tokyo-feature",
+      "name_zh": "浅草仲见世",
+      "name_ja": "浅草・仲見世",
+      "zones": [
+        {
+          "id": "tokyo-feature-z01",
+          "name_zh": "雷门前"
+        },
+        {
+          "id": "tokyo-feature-z02",
+          "name_zh": "商店街"
+        },
+        {
+          "id": "tokyo-feature-z03",
+          "name_zh": "点心摊"
+        },
+        {
+          "id": "tokyo-feature-z04",
+          "name_zh": "小巷"
+        }
+      ],
+      "actors": [
+        {
+          "id": "tokyo-feature-a01",
+          "display_name_ja": "山本",
+          "role_zh": "店主",
+          "appearance": {
+            "cloth": "#a95d5c",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "山本",
+              "ja": "この扇子は軽いですよ。",
+              "zh": "这把扇子很轻。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "きれいですね。",
+              "zh": "真漂亮。"
+            },
+            {
+              "speaker": "山本",
+              "ja": "持ち歩きやすいですよ。",
+              "zh": "带在身上很方便。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "tokyo-feature-a02",
+          "display_name_ja": "田中",
+          "role_zh": "点心摊主",
+          "appearance": {
+            "cloth": "#528d84",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "田中",
+              "ja": "焼きたてのお菓子はいかがですか。",
+              "zh": "要来点刚烤好的点心吗？",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "一つください。",
+              "zh": "请给我一个。"
+            },
+            {
+              "speaker": "田中",
+              "ja": "熱いので気をつけてください。",
+              "zh": "点心很烫，请小心。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "tokyo-feature-a03",
+          "display_name_ja": "花",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#d49358",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-female"
+          },
+          "lines": [
+            {
+              "speaker": "花",
+              "ja": "大きな提灯だね。",
+              "zh": "灯笼好大呀。",
+              "voice": "child-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "本当に大きいね。",
+              "zh": "真的很大呢。"
+            },
+            {
+              "speaker": "花",
+              "ja": "赤い色も目立つね。",
+              "zh": "红色也很显眼呢。",
+              "voice": "child-female"
+            }
+          ]
+        },
+        {
+          "id": "tokyo-feature-a04",
+          "display_name_ja": "森",
+          "role_zh": "街区向导",
+          "appearance": {
+            "cloth": "#7387a5",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "森",
+              "ja": "お寺はこの先です。",
+              "zh": "寺庙就在前面。",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ありがとうございます。",
+              "zh": "谢谢。"
+            },
+            {
+              "speaker": "森",
+              "ja": "ゆっくり歩いてくださいね。",
+              "zh": "请慢慢走。",
+              "voice": "adult-male"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "kyoto",
+      "id": "kyoto-feature",
+      "name_zh": "祇园花见小路",
+      "name_ja": "祇園・花見小路",
+      "zones": [
+        {
+          "id": "kyoto-feature-z01",
+          "name_zh": "石板入口"
+        },
+        {
+          "id": "kyoto-feature-z02",
+          "name_zh": "町家小路"
+        },
+        {
+          "id": "kyoto-feature-z03",
+          "name_zh": "茶铺门前"
+        },
+        {
+          "id": "kyoto-feature-z04",
+          "name_zh": "街角小庭"
+        }
+      ],
+      "actors": [
+        {
+          "id": "kyoto-feature-a01",
+          "display_name_ja": "千代",
+          "role_zh": "茶铺店员",
+          "appearance": {
+            "cloth": "#a97a88",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "千代",
+              "ja": "温かいお茶はいかがですか。",
+              "zh": "要喝热茶吗？",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "お願いします。",
+              "zh": "好的，麻烦了。"
+            },
+            {
+              "speaker": "千代",
+              "ja": "どうぞ、ごゆっくり。",
+              "zh": "请慢慢品尝。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-feature-a02",
+          "display_name_ja": "村上",
+          "role_zh": "町家匠人",
+          "appearance": {
+            "cloth": "#777e63",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "村上",
+              "ja": "木の格子を直しています。",
+              "zh": "我在修木格栅。",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "すてきですね。",
+              "zh": "真好看。"
+            },
+            {
+              "speaker": "村上",
+              "ja": "町の景色を大切にしています。",
+              "zh": "我们很珍惜街道的景致。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-feature-a03",
+          "display_name_ja": "葵",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#ce9f7b",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-female"
+          },
+          "lines": [
+            {
+              "speaker": "葵",
+              "ja": "この道は静かだね。",
+              "zh": "这条路很安静呢。",
+              "voice": "child-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "そうですね。",
+              "zh": "是啊。"
+            },
+            {
+              "speaker": "葵",
+              "ja": "足音がよく聞こえるね。",
+              "zh": "能清楚地听见脚步声呢。",
+              "voice": "child-female"
+            }
+          ]
+        },
+        {
+          "id": "kyoto-feature-a04",
+          "display_name_ja": "西村",
+          "role_zh": "街区向导",
+          "appearance": {
+            "cloth": "#6b8796",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "西村",
+              "ja": "石畳で足元に気をつけてください。",
+              "zh": "石板路上请注意脚下。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "はい、気をつけます。",
+              "zh": "好的，我会注意。"
+            },
+            {
+              "speaker": "西村",
+              "ja": "どうぞ、よい散歩を。",
+              "zh": "祝您散步愉快。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "osaka",
+      "id": "osaka-feature",
+      "name_zh": "道顿堀河畔",
+      "name_ja": "道頓堀",
+      "zones": [
+        {
+          "id": "osaka-feature-z01",
+          "name_zh": "河畔步道"
+        },
+        {
+          "id": "osaka-feature-z02",
+          "name_zh": "美食街"
+        },
+        {
+          "id": "osaka-feature-z03",
+          "name_zh": "小桥"
+        },
+        {
+          "id": "osaka-feature-z04",
+          "name_zh": "招牌广场"
+        }
+      ],
+      "actors": [
+        {
+          "id": "osaka-feature-a01",
+          "display_name_ja": "中田",
+          "role_zh": "摊主",
+          "appearance": {
+            "cloth": "#c47846",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "中田",
+              "ja": "たこ焼きはいかがですか。",
+              "zh": "要来章鱼烧吗？",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "一皿ください。",
+              "zh": "请给我一份。"
+            },
+            {
+              "speaker": "中田",
+              "ja": "熱いうちにどうぞ。",
+              "zh": "请趁热吃。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "osaka-feature-a02",
+          "display_name_ja": "恵美",
+          "role_zh": "餐馆店员",
+          "appearance": {
+            "cloth": "#a65d5d",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "恵美",
+              "ja": "お席はこちらです。",
+              "zh": "座位在这边。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ありがとうございます。",
+              "zh": "谢谢。"
+            },
+            {
+              "speaker": "恵美",
+              "ja": "ごゆっくりどうぞ。",
+              "zh": "请慢用。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "osaka-feature-a03",
+          "display_name_ja": "健太",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#628ba0",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-male"
+          },
+          "lines": [
+            {
+              "speaker": "健太",
+              "ja": "川に船が見えるよ。",
+              "zh": "能看到河上的船哦。",
+              "voice": "child-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "本当ですね。",
+              "zh": "真的呢。"
+            },
+            {
+              "speaker": "健太",
+              "ja": "水の上を進んでいるね。",
+              "zh": "它正沿着水面前进呢。",
+              "voice": "child-male"
+            }
+          ]
+        },
+        {
+          "id": "osaka-feature-a04",
+          "display_name_ja": "大西",
+          "role_zh": "街区向导",
+          "appearance": {
+            "cloth": "#9d7654",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "大西",
+              "ja": "橋から川がよく見えます。",
+              "zh": "从桥上能清楚地看到河。",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "行ってみます。",
+              "zh": "我去看看。"
+            },
+            {
+              "speaker": "大西",
+              "ja": "橋の上では足元にも気をつけて。",
+              "zh": "在桥上也请注意脚下。",
+              "voice": "adult-male"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "nara",
+      "id": "nara-feature",
+      "name_zh": "奈良公园步道",
+      "name_ja": "奈良公園",
+      "zones": [
+        {
+          "id": "nara-feature-z01",
+          "name_zh": "公园入口"
+        },
+        {
+          "id": "nara-feature-z02",
+          "name_zh": "林荫道"
+        },
+        {
+          "id": "nara-feature-z03",
+          "name_zh": "草地"
+        },
+        {
+          "id": "nara-feature-z04",
+          "name_zh": "休息处"
+        }
+      ],
+      "actors": [
+        {
+          "id": "nara-feature-a01",
+          "display_name_ja": "若林",
+          "role_zh": "公园工作人员",
+          "appearance": {
+            "cloth": "#73905f",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "若林",
+              "ja": "鹿には静かに近づいてください。",
+              "zh": "请安静地靠近鹿。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "わかりました。",
+              "zh": "知道了。"
+            },
+            {
+              "speaker": "若林",
+              "ja": "鹿にも休む時間が必要です。",
+              "zh": "鹿也需要休息的时间。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "nara-feature-a02",
+          "display_name_ja": "翔",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#bd845c",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "child-male"
+          },
+          "lines": [
+            {
+              "speaker": "翔",
+              "ja": "鹿があそこにいるよ。",
+              "zh": "鹿在那里哦。",
+              "voice": "child-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "かわいいですね。",
+              "zh": "真可爱。"
+            },
+            {
+              "speaker": "翔",
+              "ja": "少し離れて見よう。",
+              "zh": "我们稍微远一点看吧。",
+              "voice": "child-male"
+            }
+          ]
+        },
+        {
+          "id": "nara-feature-a03",
+          "display_name_ja": "岡田",
+          "role_zh": "茶摊店主",
+          "appearance": {
+            "cloth": "#5d837d",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "岡田",
+              "ja": "お茶で一休みしませんか。",
+              "zh": "要喝茶休息一下吗？",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "そうします。",
+              "zh": "好啊。"
+            },
+            {
+              "speaker": "岡田",
+              "ja": "温かいお茶を用意しますね。",
+              "zh": "我来准备热茶。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "nara-feature-a04",
+          "display_name_ja": "美月",
+          "role_zh": "游客",
+          "appearance": {
+            "cloth": "#aa786f",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "美月",
+              "ja": "木陰は涼しいですね。",
+              "zh": "树荫下很凉快呢。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "気持ちいいですね。",
+              "zh": "很舒服呢。"
+            },
+            {
+              "speaker": "美月",
+              "ja": "ここで少し休みましょう。",
+              "zh": "我们在这里歇一会儿吧。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "hiroshima",
+      "id": "hiroshima-feature",
+      "name_zh": "和平纪念公园河畔",
+      "name_ja": "平和記念公園",
+      "zones": [
+        {
+          "id": "hiroshima-feature-z01",
+          "name_zh": "河畔入口"
+        },
+        {
+          "id": "hiroshima-feature-z02",
+          "name_zh": "林荫步道"
+        },
+        {
+          "id": "hiroshima-feature-z03",
+          "name_zh": "休憩广场"
+        },
+        {
+          "id": "hiroshima-feature-z04",
+          "name_zh": "河边"
+        }
+      ],
+      "actors": [
+        {
+          "id": "hiroshima-feature-a01",
+          "display_name_ja": "川野",
+          "role_zh": "公园向导",
+          "appearance": {
+            "cloth": "#768d84",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "川野",
+              "ja": "ここでは静かに過ごしましょう。",
+              "zh": "请在这里安静参观。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "はい、わかりました。",
+              "zh": "好的，我知道了。"
+            },
+            {
+              "speaker": "川野",
+              "ja": "ご協力ありがとうございます。",
+              "zh": "感谢您的配合。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-feature-a02",
+          "display_name_ja": "広瀬",
+          "role_zh": "志愿者",
+          "appearance": {
+            "cloth": "#657783",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "広瀬",
+              "ja": "川の向こうにも道があります。",
+              "zh": "河对岸也有路。",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ありがとうございます。",
+              "zh": "谢谢。"
+            },
+            {
+              "speaker": "広瀬",
+              "ja": "橋から渡ることができますよ。",
+              "zh": "可以从桥上过去。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-feature-a03",
+          "display_name_ja": "優",
+          "role_zh": "学生",
+          "appearance": {
+            "cloth": "#b79165",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-male"
+          },
+          "lines": [
+            {
+              "speaker": "優",
+              "ja": "平和について考えています。",
+              "zh": "我正在思考和平。",
+              "voice": "child-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "大切なことですね。",
+              "zh": "这是很重要的事呢。"
+            },
+            {
+              "speaker": "優",
+              "ja": "みんなで考えたいですね。",
+              "zh": "希望大家一起思考。",
+              "voice": "child-male"
+            }
+          ]
+        },
+        {
+          "id": "hiroshima-feature-a04",
+          "display_name_ja": "石田",
+          "role_zh": "旅客",
+          "appearance": {
+            "cloth": "#a57471",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "石田",
+              "ja": "少し休んでから歩きます。",
+              "zh": "休息一会儿再走。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ゆっくりしましょう。",
+              "zh": "我们慢慢来吧。"
+            },
+            {
+              "speaker": "石田",
+              "ja": "水の音を聞くと落ち着きます。",
+              "zh": "听着水声让人平静。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "fukuoka",
+      "id": "fukuoka-feature",
+      "name_zh": "中洲屋台街",
+      "name_ja": "中洲の屋台",
+      "zones": [
+        {
+          "id": "fukuoka-feature-z01",
+          "name_zh": "河畔入口"
+        },
+        {
+          "id": "fukuoka-feature-z02",
+          "name_zh": "屋台小路"
+        },
+        {
+          "id": "fukuoka-feature-z03",
+          "name_zh": "摊位前"
+        },
+        {
+          "id": "fukuoka-feature-z04",
+          "name_zh": "河边座席"
+        }
+      ],
+      "actors": [
+        {
+          "id": "fukuoka-feature-a01",
+          "display_name_ja": "松本",
+          "role_zh": "屋台店主",
+          "appearance": {
+            "cloth": "#a56c57",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "松本",
+              "ja": "ラーメンはいかがですか。",
+              "zh": "要来碗拉面吗？",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "一杯お願いします。",
+              "zh": "请给我一碗。"
+            },
+            {
+              "speaker": "松本",
+              "ja": "少々お待ちくださいね。",
+              "zh": "请稍等一下。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "fukuoka-feature-a02",
+          "display_name_ja": "真由",
+          "role_zh": "摊位店员",
+          "appearance": {
+            "cloth": "#6a938d",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "真由",
+              "ja": "お水をどうぞ。",
+              "zh": "请喝水。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ありがとうございます。",
+              "zh": "谢谢。"
+            },
+            {
+              "speaker": "真由",
+              "ja": "熱いのでお気をつけください。",
+              "zh": "食物很烫，请小心。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "fukuoka-feature-a03",
+          "display_name_ja": "空",
+          "role_zh": "学生",
+          "appearance": {
+            "cloth": "#d8a66d",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-male"
+          },
+          "lines": [
+            {
+              "speaker": "空",
+              "ja": "いいにおいがするね。",
+              "zh": "闻起来好香啊。",
+              "voice": "child-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "何を食べましょうか。",
+              "zh": "吃什么好呢？"
+            },
+            {
+              "speaker": "空",
+              "ja": "どれもおいしそうだね。",
+              "zh": "看起来都很好吃呢。",
+              "voice": "child-male"
+            }
+          ]
+        },
+        {
+          "id": "fukuoka-feature-a04",
+          "display_name_ja": "井上",
+          "role_zh": "本地居民",
+          "appearance": {
+            "cloth": "#798a68",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "井上",
+              "ja": "川のそばを歩きましょう。",
+              "zh": "沿着河边走走吧。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "いいですね。",
+              "zh": "好啊。"
+            },
+            {
+              "speaker": "井上",
+              "ja": "夜の景色も楽しみですね。",
+              "zh": "夜景也很值得期待呢。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "sapporo",
+      "id": "sapporo-feature",
+      "name_zh": "大通公园",
+      "name_ja": "大通公園",
+      "zones": [
+        {
+          "id": "sapporo-feature-z01",
+          "name_zh": "公园入口"
+        },
+        {
+          "id": "sapporo-feature-z02",
+          "name_zh": "林荫道"
+        },
+        {
+          "id": "sapporo-feature-z03",
+          "name_zh": "长椅"
+        },
+        {
+          "id": "sapporo-feature-z04",
+          "name_zh": "钟楼远景"
+        }
+      ],
+      "actors": [
+        {
+          "id": "sapporo-feature-a01",
+          "display_name_ja": "雪乃",
+          "role_zh": "公园向导",
+          "appearance": {
+            "cloth": "#916f84",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "雪乃",
+              "ja": "寒いので暖かくしてくださいね。",
+              "zh": "天气冷，请注意保暖。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "はい、ありがとうございます。",
+              "zh": "好的，谢谢。"
+            },
+            {
+              "speaker": "雪乃",
+              "ja": "滑りやすい場所にもご注意を。",
+              "zh": "也请注意容易打滑的地方。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "sapporo-feature-a02",
+          "display_name_ja": "大地",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#66869d",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "child-male"
+          },
+          "lines": [
+            {
+              "speaker": "大地",
+              "ja": "雪が積もっているよ。",
+              "zh": "积雪啦。",
+              "voice": "child-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "きれいですね。",
+              "zh": "真漂亮。"
+            },
+            {
+              "speaker": "大地",
+              "ja": "足跡をつけてみよう。",
+              "zh": "我们来踩出脚印吧。",
+              "voice": "child-male"
+            }
+          ]
+        },
+        {
+          "id": "sapporo-feature-a03",
+          "display_name_ja": "佐々木",
+          "role_zh": "咖啡摊主",
+          "appearance": {
+            "cloth": "#d1a76a",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "佐々木",
+              "ja": "温かい飲み物はいかがですか。",
+              "zh": "要来杯热饮吗？",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "一つお願いします。",
+              "zh": "请给我一杯。"
+            },
+            {
+              "speaker": "佐々木",
+              "ja": "手も温まりますよ。",
+              "zh": "也能暖暖手哦。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "sapporo-feature-a04",
+          "display_name_ja": "高橋",
+          "role_zh": "游客",
+          "appearance": {
+            "cloth": "#6c8c83",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "高橋",
+              "ja": "ベンチで休みませんか。",
+              "zh": "要在长椅上休息吗？",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "少し休みましょう。",
+              "zh": "休息一下吧。"
+            },
+            {
+              "speaker": "高橋",
+              "ja": "無理せず歩きましょう。",
+              "zh": "我们不要勉强，慢慢走吧。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "region": "okinawa",
+      "id": "okinawa-feature",
+      "name_zh": "首里城周边",
+      "name_ja": "首里城周辺",
+      "zones": [
+        {
+          "id": "okinawa-feature-z01",
+          "name_zh": "石门入口"
+        },
+        {
+          "id": "okinawa-feature-z02",
+          "name_zh": "石板路"
+        },
+        {
+          "id": "okinawa-feature-z03",
+          "name_zh": "街角广场"
+        },
+        {
+          "id": "okinawa-feature-z04",
+          "name_zh": "红瓦小屋"
+        }
+      ],
+      "actors": [
+        {
+          "id": "okinawa-feature-a01",
+          "display_name_ja": "比嘉",
+          "role_zh": "本地向导",
+          "appearance": {
+            "cloth": "#9d6654",
+            "hair": "#3b302e",
+            "trousers": "#43545b",
+            "hairstyle": "bun",
+            "accessory": "apron",
+            "agePresentation": "adult-male"
+          },
+          "lines": [
+            {
+              "speaker": "比嘉",
+              "ja": "この先に石の門があります。",
+              "zh": "前面有一座石门。",
+              "voice": "adult-male"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "見に行きます。",
+              "zh": "我去看看。"
+            },
+            {
+              "speaker": "比嘉",
+              "ja": "坂道なのでゆっくりどうぞ。",
+              "zh": "这里是坡路，请慢慢走。",
+              "voice": "adult-male"
+            }
+          ]
+        },
+        {
+          "id": "okinawa-feature-a02",
+          "display_name_ja": "美海",
+          "role_zh": "店员",
+          "appearance": {
+            "cloth": "#5e9c9d",
+            "hair": "#493a32",
+            "trousers": "#594b50",
+            "hairstyle": "short",
+            "accessory": "vest",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "美海",
+              "ja": "冷たいお茶をどうぞ。",
+              "zh": "请喝凉茶。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "ありがとうございます。",
+              "zh": "谢谢。"
+            },
+            {
+              "speaker": "美海",
+              "ja": "暑い日は水分が大切です。",
+              "zh": "天气热的时候补水很重要。",
+              "voice": "adult-female"
+            }
+          ]
+        },
+        {
+          "id": "okinawa-feature-a03",
+          "display_name_ja": "結",
+          "role_zh": "小学生",
+          "appearance": {
+            "cloth": "#e0a972",
+            "hair": "#342c29",
+            "trousers": "#526a67",
+            "hairstyle": "bob",
+            "accessory": "backpack",
+            "agePresentation": "child-female"
+          },
+          "lines": [
+            {
+              "speaker": "結",
+              "ja": "赤い屋根が見えるね。",
+              "zh": "能看到红色的屋顶呢。",
+              "voice": "child-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "本当ですね。",
+              "zh": "真的呢。"
+            },
+            {
+              "speaker": "結",
+              "ja": "青い空によく合うね。",
+              "zh": "和蓝天很相配呢。",
+              "voice": "child-female"
+            }
+          ]
+        },
+        {
+          "id": "okinawa-feature-a04",
+          "display_name_ja": "新垣",
+          "role_zh": "手工艺人",
+          "appearance": {
+            "cloth": "#957b91",
+            "hair": "#574437",
+            "trousers": "#4a5366",
+            "hairstyle": "long",
+            "accessory": "bag",
+            "agePresentation": "adult-female"
+          },
+          "lines": [
+            {
+              "speaker": "新垣",
+              "ja": "これは手作りのお守りです。",
+              "zh": "这是手工制作的护身符。",
+              "voice": "adult-female"
+            },
+            {
+              "speaker": "旅人",
+              "ja": "すてきですね。",
+              "zh": "真好看。"
+            },
+            {
+              "speaker": "新垣",
+              "ja": "旅の思い出になるとうれしいです。",
+              "zh": "希望能成为您旅行的纪念。",
+              "voice": "adult-female"
+            }
+          ]
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}

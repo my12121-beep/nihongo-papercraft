@@ -1,0 +1,20 @@
+{
+  "name": "nihongo-papercraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build_runtime_data.mjs && node papercraft-lab/build-paper8.mjs",
+    "start": "node scripts/preview.mjs",
+    "dev": "npm run build && npm start",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node papercraft-lab/check-speech.mjs && node cloud/check.mjs && node cloud/check-orientation.mjs && node papercraft-lab/check-fullscreen.mjs && node papercraft-lab/check-cover.mjs && node papercraft-lab/check-shiba.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "vite": "^7.0.0"
+  }
+}

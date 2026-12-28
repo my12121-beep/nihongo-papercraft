@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {relatedWords,matchesEncounter} from '../src/dialogue-words.js';
+test('dialogue lookup offers exact, nonoverlapping regional entries',()=>{const items=[{id:'1',region:'tokyo',surface:'ホテル'},{id:'2',region:'tokyo',surface:'ホテルの入口'},{id:'3',region:'tokyo',surface:'入口'},{id:'4',region:'kyoto',surface:'京都'},{id:'5',region:'tokyo',surface:'駅'}];assert.deepEqual(relatedWords('ホテルの入口です。','tokyo',items).map(x=>x.id),['2']);assert.deepEqual(relatedWords('京都駅です。','tokyo',items),[]);assert.deepEqual(relatedWords('', 'tokyo', items),[])});
+
+test('single-character vocabulary is recorded at conservative boundaries',()=>{const word={region:'tokyo',surface:'水'};assert.equal(matchesEncounter('水',word,'tokyo'),true);assert.equal(matchesEncounter('水曜日',word,'tokyo'),false);assert.equal(matchesEncounter('水をください。',word,'tokyo'),true);assert.equal(matchesEncounter('水',word,'kyoto'),false)});
+
+test('curated inflections connect travel dialogue to dictionary forms',async()=>{const fs=await import('node:fs');const words=JSON.parse(fs.readFileSync(new URL('../src/lexicon.json',import.meta.url))).items,go=words.find(x=>x.region==='nara'&&x.surface==='行く');assert.equal(matchesEncounter('公園へ行きます。',go,'nara'),true);assert.equal(matchesEncounter('公園へ行きます。',go,'kyoto'),false);assert.equal(relatedWords('公園へ行きます。','nara',words).some(x=>x.id===go.id),true)});
+
+test('currency matches amounts but not unrelated words',()=>{const yen={region:'osaka',surface:'円'};assert.equal(matchesEncounter('二つで何円ですか。',yen,'osaka'),true);assert.equal(matchesEncounter('五百円です。',yen,'osaka'),true);assert.equal(matchesEncounter('100円です。',yen,'osaka'),true);assert.equal(matchesEncounter('円盤を見ます。',yen,'osaka'),false);assert.equal(matchesEncounter('自然です。',yen,'osaka'),false)});
+
+test('color accepts an adjectival phrase without matching unrelated compounds',()=>{const color={region:'fukuoka',surface:'色'};assert.equal(matchesEncounter('好きな色を聞きます。',color,'fukuoka'),true);assert.equal(matchesEncounter('茶色の箱です。',color,'fukuoka'),false)});

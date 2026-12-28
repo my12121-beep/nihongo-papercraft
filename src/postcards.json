@@ -1,0 +1,13 @@
+{
+  "status": "draft_needs_japanese_review",
+  "cards": [
+    {"id":"tokyo","ja":"東京","zh":"东京"},
+    {"id":"kyoto","ja":"京都","zh":"京都"},
+    {"id":"osaka","ja":"大阪","zh":"大阪"},
+    {"id":"nara","ja":"奈良","zh":"奈良"},
+    {"id":"hiroshima","ja":"広島","zh":"广岛"},
+    {"id":"fukuoka","ja":"福岡","zh":"福冈"},
+    {"id":"sapporo","ja":"札幌","zh":"札幌"},
+    {"id":"okinawa","ja":"沖縄","zh":"冲绳"}
+  ]
+}

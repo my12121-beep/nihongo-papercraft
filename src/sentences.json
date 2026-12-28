@@ -1,0 +1,729 @@
+{
+  "items": [
+    {
+      "id": "sentence-tokyo",
+      "region": "tokyo",
+      "grammar_id": "gram-25d8c57c4918",
+      "ja": "ホテルはどこですか。",
+      "zh": "旅馆在哪里？",
+      "tokens": [
+        "ホテル",
+        "は",
+        "どこ",
+        "ですか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-tokyo-02",
+      "region": "tokyo",
+      "grammar_id": "gram-d21671828f7b",
+      "ja": "ここは駅です。",
+      "zh": "这里是车站。",
+      "tokens": [
+        "ここ",
+        "は",
+        "駅",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-tokyo-03",
+      "region": "tokyo",
+      "grammar_id": "gram-089a4d59c7de",
+      "ja": "ホテルは駅の近くです。",
+      "zh": "旅馆在车站附近。",
+      "tokens": [
+        "ホテル",
+        "は",
+        "駅",
+        "の",
+        "近く",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-tokyo-04",
+      "region": "tokyo",
+      "grammar_id": "gram-a3b7e8775514",
+      "ja": "水をください。",
+      "zh": "请给我水。",
+      "tokens": [
+        "水",
+        "を",
+        "ください",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-tokyo-05",
+      "region": "tokyo",
+      "grammar_id": "gram-92e8efc327e9",
+      "ja": "予約があります。",
+      "zh": "我有预订。",
+      "tokens": [
+        "予約",
+        "が",
+        "あります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-tokyo-06",
+      "region": "tokyo",
+      "grammar_id": "gram-a1b70a1723b2",
+      "ja": "青い傘を探しています。",
+      "zh": "我正在找蓝伞。",
+      "tokens": [
+        "青い",
+        "傘",
+        "を",
+        "探して",
+        "います",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto",
+      "region": "kyoto",
+      "grammar_id": "gram-8ae474d2ad1a",
+      "ja": "お茶が好きです。",
+      "zh": "我喜欢茶。",
+      "tokens": [
+        "お茶",
+        "が",
+        "好き",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto-02",
+      "region": "kyoto",
+      "grammar_id": "gram-4290ed22f10c",
+      "ja": "体験は二時から始まります。",
+      "zh": "体验两点开始。",
+      "tokens": [
+        "体験",
+        "は",
+        "二時",
+        "から",
+        "始まります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto-03",
+      "region": "kyoto",
+      "grammar_id": "gram-0d7264b9e88c",
+      "ja": "お店は五時までです。",
+      "zh": "店铺营业到五点。",
+      "tokens": [
+        "お店",
+        "は",
+        "五時",
+        "まで",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto-04",
+      "region": "kyoto",
+      "grammar_id": "gram-79cdf5b4e1ae",
+      "ja": "三時にお願いします。",
+      "zh": "请安排在三点。",
+      "tokens": [
+        "三時",
+        "に",
+        "お願いします",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto-05",
+      "region": "kyoto",
+      "grammar_id": "gram-8429b86b2217",
+      "ja": "景色を見ます。",
+      "zh": "看风景。",
+      "tokens": [
+        "景色",
+        "を",
+        "見ます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-kyoto-06",
+      "region": "kyoto",
+      "grammar_id": "gram-3b7f641ca618",
+      "ja": "一緒にお茶を飲みましょう。",
+      "zh": "一起喝茶吧。",
+      "tokens": [
+        "一緒に",
+        "お茶",
+        "を",
+        "飲みましょう",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka",
+      "region": "osaka",
+      "grammar_id": "gram-de4bfe1de5a4",
+      "ja": "これはいくらですか。",
+      "zh": "这个多少钱？",
+      "tokens": [
+        "これ",
+        "は",
+        "いくら",
+        "ですか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka-02",
+      "region": "osaka",
+      "grammar_id": "gram-de4002e622b2",
+      "ja": "お茶をお願いします。",
+      "zh": "请给我茶。",
+      "tokens": [
+        "お茶",
+        "を",
+        "お願いします",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka-03",
+      "region": "osaka",
+      "grammar_id": "gram-3f805ecac77f",
+      "ja": "おにぎりを一つください。",
+      "zh": "请给我一个饭团。",
+      "tokens": [
+        "おにぎり",
+        "を",
+        "一つ",
+        "ください",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka-04",
+      "region": "osaka",
+      "grammar_id": "gram-93d1a7c3372b",
+      "ja": "お茶にします。",
+      "zh": "我选茶。",
+      "tokens": [
+        "お茶",
+        "に",
+        "します",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka-05",
+      "region": "osaka",
+      "grammar_id": "gram-6c802b768abe",
+      "ja": "お会計は八百円です。",
+      "zh": "一共八百日元。",
+      "tokens": [
+        "お会計",
+        "は",
+        "八百円",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-osaka-06",
+      "region": "osaka",
+      "grammar_id": "gram-ea70fc949830",
+      "ja": "水はありますか。",
+      "zh": "有水吗？",
+      "tokens": [
+        "水",
+        "は",
+        "ありますか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara",
+      "region": "nara",
+      "grammar_id": "gram-e6bf93a6d01c",
+      "ja": "写真を撮ってもいいですか。",
+      "zh": "可以拍照吗？",
+      "tokens": [
+        "写真",
+        "を",
+        "撮っても",
+        "いいですか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara-02",
+      "region": "nara",
+      "grammar_id": "gram-6a4924862aae",
+      "ja": "案内所は駅の近くにあります。",
+      "zh": "服务处在车站附近。",
+      "tokens": [
+        "案内所",
+        "は",
+        "駅",
+        "の",
+        "近く",
+        "に",
+        "あります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara-03",
+      "region": "nara",
+      "grammar_id": "gram-0c378ba0a501",
+      "ja": "公園に行きます。",
+      "zh": "去公园。",
+      "tokens": [
+        "公園",
+        "に",
+        "行きます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara-04",
+      "region": "nara",
+      "grammar_id": "gram-7a3975060114",
+      "ja": "公園へ行きます。",
+      "zh": "去公园。",
+      "tokens": [
+        "公園",
+        "へ",
+        "行きます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara-05",
+      "region": "nara",
+      "grammar_id": "gram-8e9e6a0abfd8",
+      "ja": "右に曲がります。",
+      "zh": "向右转。",
+      "tokens": [
+        "右",
+        "に",
+        "曲がります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-nara-06",
+      "region": "nara",
+      "grammar_id": "gram-8f5936b29247",
+      "ja": "ここで待ってください。",
+      "zh": "请在这里等。",
+      "tokens": [
+        "ここ",
+        "で",
+        "待ってください",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima",
+      "region": "hiroshima",
+      "grammar_id": "gram-c92fb03bb704",
+      "ja": "電車に乗ります。",
+      "zh": "乘坐电车。",
+      "tokens": [
+        "電車",
+        "に",
+        "乗ります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima-02",
+      "region": "hiroshima",
+      "grammar_id": "gram-f40e2815706e",
+      "ja": "十時から五時までです。",
+      "zh": "从十点到五点。",
+      "tokens": [
+        "十時",
+        "から",
+        "五時",
+        "まで",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima-03",
+      "region": "hiroshima",
+      "grammar_id": "gram-302ef5f0f97a",
+      "ja": "バスを降ります。",
+      "zh": "下公交车。",
+      "tokens": [
+        "バス",
+        "を",
+        "降ります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima-04",
+      "region": "hiroshima",
+      "grammar_id": "gram-bbbc46b95edb",
+      "ja": "電車は何時に出発しますか。",
+      "zh": "电车几点出发？",
+      "tokens": [
+        "電車",
+        "は",
+        "何時",
+        "に",
+        "出発しますか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima-05",
+      "region": "hiroshima",
+      "grammar_id": "gram-8c1c50ce4cf8",
+      "ja": "切符を一枚ください。",
+      "zh": "请给我一张车票。",
+      "tokens": [
+        "切符",
+        "を",
+        "一枚",
+        "ください",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-hiroshima-06",
+      "region": "hiroshima",
+      "grammar_id": "gram-c990e49305db",
+      "ja": "メッセージを読んでみます。",
+      "zh": "我试着读读留言。",
+      "tokens": [
+        "メッセージ",
+        "を",
+        "読んでみます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka",
+      "region": "fukuoka",
+      "grammar_id": "gram-5f8c0dfcadff",
+      "ja": "手紙を送りたいです。",
+      "zh": "我想寄信。",
+      "tokens": [
+        "手紙",
+        "を",
+        "送りたい",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka-02",
+      "region": "fukuoka",
+      "grammar_id": "gram-1e83686eb3cd",
+      "ja": "友達へのお土産を探しています。",
+      "zh": "我在找送给朋友的伴手礼。",
+      "tokens": [
+        "友達への",
+        "お土産",
+        "を",
+        "探しています",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka-03",
+      "region": "fukuoka",
+      "grammar_id": "gram-b5c32d848334",
+      "ja": "ほかにありますか。",
+      "zh": "还有其他的吗？",
+      "tokens": [
+        "ほかに",
+        "ありますか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka-04",
+      "region": "fukuoka",
+      "grammar_id": "gram-bb74f5facee4",
+      "ja": "この箱はあの箱より小さいです。",
+      "zh": "这个盒子比那个盒子小。",
+      "tokens": [
+        "この箱",
+        "は",
+        "あの箱",
+        "より",
+        "小さい",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka-05",
+      "region": "fukuoka",
+      "grammar_id": "gram-c22316727f0e",
+      "ja": "こちらのほうがあちらより軽いです。",
+      "zh": "这个比那个轻。",
+      "tokens": [
+        "こちら",
+        "のほうが",
+        "あちら",
+        "より",
+        "軽い",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-fukuoka-06",
+      "region": "fukuoka",
+      "grammar_id": "gram-e13533ebe543",
+      "ja": "小さい箱が欲しいです。",
+      "zh": "我想要一个小盒子。",
+      "tokens": [
+        "小さい箱",
+        "が",
+        "欲しい",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo",
+      "region": "sapporo",
+      "grammar_id": "gram-827e3641129d",
+      "ja": "雪が降っています。",
+      "zh": "正在下雪。",
+      "tokens": [
+        "雪",
+        "が",
+        "降って",
+        "います",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo-02",
+      "region": "sapporo",
+      "grammar_id": "gram-a388a6b61243",
+      "ja": "今日は寒いです。",
+      "zh": "今天很冷。",
+      "tokens": [
+        "今日",
+        "は",
+        "寒い",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo-03",
+      "region": "sapporo",
+      "grammar_id": "gram-f0a9ff425387",
+      "ja": "コートを着てみてもいいですか。",
+      "zh": "可以试穿外套吗？",
+      "tokens": [
+        "コート",
+        "を",
+        "着てみても",
+        "いいですか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo-04",
+      "region": "sapporo",
+      "grammar_id": "gram-9090dc638333",
+      "ja": "中で休みませんか。",
+      "zh": "要不要在室内休息？",
+      "tokens": [
+        "中",
+        "で",
+        "休みませんか",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo-05",
+      "region": "sapporo",
+      "grammar_id": "gram-0a0cc0df2b90",
+      "ja": "寒いですから、中で休みます。",
+      "zh": "因为冷，所以在室内休息。",
+      "tokens": [
+        "寒い",
+        "ですから",
+        "、",
+        "中",
+        "で",
+        "休みます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-sapporo-06",
+      "region": "sapporo",
+      "grammar_id": "gram-1fd9af720fc0",
+      "ja": "暖かい服を着ましょう。",
+      "zh": "穿暖和的衣服吧。",
+      "tokens": [
+        "暖かい",
+        "服",
+        "を",
+        "着ましょう",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa",
+      "region": "okinawa",
+      "grammar_id": "gram-4545ec2d15a6",
+      "ja": "イベントに参加します。",
+      "zh": "参加活动。",
+      "tokens": [
+        "イベント",
+        "に",
+        "参加",
+        "します",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa-02",
+      "region": "okinawa",
+      "grammar_id": "gram-de4deaf6a4e7",
+      "ja": "イベントは広場で行います。",
+      "zh": "活动在广场举行。",
+      "tokens": [
+        "イベント",
+        "は",
+        "広場",
+        "で",
+        "行います",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa-03",
+      "region": "okinawa",
+      "grammar_id": "gram-922115ba96cf",
+      "ja": "京都に行ったことがあります。",
+      "zh": "我去过京都。",
+      "tokens": [
+        "京都",
+        "に",
+        "行ったこと",
+        "が",
+        "あります",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa-04",
+      "region": "okinawa",
+      "grammar_id": "gram-eb6d7745f9a0",
+      "ja": "写真を見てから手紙を書きます。",
+      "zh": "看完照片后写信。",
+      "tokens": [
+        "写真",
+        "を",
+        "見てから",
+        "手紙",
+        "を",
+        "書きます",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa-05",
+      "region": "okinawa",
+      "grammar_id": "gram-62bf9d569c6d",
+      "ja": "また日本へ行きたいです。",
+      "zh": "我想再去日本。",
+      "tokens": [
+        "また",
+        "日本",
+        "へ",
+        "行きたい",
+        "です",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "sentence-okinawa-06",
+      "region": "okinawa",
+      "grammar_id": "gram-55ab192e4d0d",
+      "ja": "また一緒に旅をしましょう。",
+      "zh": "下次再一起旅行吧。",
+      "tokens": [
+        "また",
+        "一緒に",
+        "旅",
+        "を",
+        "しましょう",
+        "。"
+      ],
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}

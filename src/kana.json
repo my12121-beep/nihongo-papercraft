@@ -1,0 +1,557 @@
+{
+  "status": "draft_needs_japanese_review",
+  "items": [
+    {
+      "id": "a",
+      "roman": "a",
+      "hira": {
+        "ja": "あ",
+        "zh": "a（平假名）"
+      },
+      "kata": {
+        "ja": "ア",
+        "zh": "a（片假名）"
+      }
+    },
+    {
+      "id": "i",
+      "roman": "i",
+      "hira": {
+        "ja": "い",
+        "zh": "i（平假名）"
+      },
+      "kata": {
+        "ja": "イ",
+        "zh": "i（片假名）"
+      }
+    },
+    {
+      "id": "u",
+      "roman": "u",
+      "hira": {
+        "ja": "う",
+        "zh": "u（平假名）"
+      },
+      "kata": {
+        "ja": "ウ",
+        "zh": "u（片假名）"
+      }
+    },
+    {
+      "id": "e",
+      "roman": "e",
+      "hira": {
+        "ja": "え",
+        "zh": "e（平假名）"
+      },
+      "kata": {
+        "ja": "エ",
+        "zh": "e（片假名）"
+      }
+    },
+    {
+      "id": "o",
+      "roman": "o",
+      "hira": {
+        "ja": "お",
+        "zh": "o（平假名）"
+      },
+      "kata": {
+        "ja": "オ",
+        "zh": "o（片假名）"
+      }
+    },
+    {
+      "id": "ka",
+      "roman": "ka",
+      "hira": {
+        "ja": "か",
+        "zh": "ka（平假名）"
+      },
+      "kata": {
+        "ja": "カ",
+        "zh": "ka（片假名）"
+      }
+    },
+    {
+      "id": "ki",
+      "roman": "ki",
+      "hira": {
+        "ja": "き",
+        "zh": "ki（平假名）"
+      },
+      "kata": {
+        "ja": "キ",
+        "zh": "ki（片假名）"
+      }
+    },
+    {
+      "id": "ku",
+      "roman": "ku",
+      "hira": {
+        "ja": "く",
+        "zh": "ku（平假名）"
+      },
+      "kata": {
+        "ja": "ク",
+        "zh": "ku（片假名）"
+      }
+    },
+    {
+      "id": "ke",
+      "roman": "ke",
+      "hira": {
+        "ja": "け",
+        "zh": "ke（平假名）"
+      },
+      "kata": {
+        "ja": "ケ",
+        "zh": "ke（片假名）"
+      }
+    },
+    {
+      "id": "ko",
+      "roman": "ko",
+      "hira": {
+        "ja": "こ",
+        "zh": "ko（平假名）"
+      },
+      "kata": {
+        "ja": "コ",
+        "zh": "ko（片假名）"
+      }
+    },
+    {
+      "id": "sa",
+      "roman": "sa",
+      "hira": {
+        "ja": "さ",
+        "zh": "sa（平假名）"
+      },
+      "kata": {
+        "ja": "サ",
+        "zh": "sa（片假名）"
+      }
+    },
+    {
+      "id": "shi",
+      "roman": "shi",
+      "hira": {
+        "ja": "し",
+        "zh": "shi（平假名）"
+      },
+      "kata": {
+        "ja": "シ",
+        "zh": "shi（片假名）"
+      }
+    },
+    {
+      "id": "su",
+      "roman": "su",
+      "hira": {
+        "ja": "す",
+        "zh": "su（平假名）"
+      },
+      "kata": {
+        "ja": "ス",
+        "zh": "su（片假名）"
+      }
+    },
+    {
+      "id": "se",
+      "roman": "se",
+      "hira": {
+        "ja": "せ",
+        "zh": "se（平假名）"
+      },
+      "kata": {
+        "ja": "セ",
+        "zh": "se（片假名）"
+      }
+    },
+    {
+      "id": "so",
+      "roman": "so",
+      "hira": {
+        "ja": "そ",
+        "zh": "so（平假名）"
+      },
+      "kata": {
+        "ja": "ソ",
+        "zh": "so（片假名）"
+      }
+    },
+    {
+      "id": "ta",
+      "roman": "ta",
+      "hira": {
+        "ja": "た",
+        "zh": "ta（平假名）"
+      },
+      "kata": {
+        "ja": "タ",
+        "zh": "ta（片假名）"
+      }
+    },
+    {
+      "id": "chi",
+      "roman": "chi",
+      "hira": {
+        "ja": "ち",
+        "zh": "chi（平假名）"
+      },
+      "kata": {
+        "ja": "チ",
+        "zh": "chi（片假名）"
+      }
+    },
+    {
+      "id": "tsu",
+      "roman": "tsu",
+      "hira": {
+        "ja": "つ",
+        "zh": "tsu（平假名）"
+      },
+      "kata": {
+        "ja": "ツ",
+        "zh": "tsu（片假名）"
+      }
+    },
+    {
+      "id": "te",
+      "roman": "te",
+      "hira": {
+        "ja": "て",
+        "zh": "te（平假名）"
+      },
+      "kata": {
+        "ja": "テ",
+        "zh": "te（片假名）"
+      }
+    },
+    {
+      "id": "to",
+      "roman": "to",
+      "hira": {
+        "ja": "と",
+        "zh": "to（平假名）"
+      },
+      "kata": {
+        "ja": "ト",
+        "zh": "to（片假名）"
+      }
+    },
+    {
+      "id": "na",
+      "roman": "na",
+      "hira": {
+        "ja": "な",
+        "zh": "na（平假名）"
+      },
+      "kata": {
+        "ja": "ナ",
+        "zh": "na（片假名）"
+      }
+    },
+    {
+      "id": "ni",
+      "roman": "ni",
+      "hira": {
+        "ja": "に",
+        "zh": "ni（平假名）"
+      },
+      "kata": {
+        "ja": "ニ",
+        "zh": "ni（片假名）"
+      }
+    },
+    {
+      "id": "nu",
+      "roman": "nu",
+      "hira": {
+        "ja": "ぬ",
+        "zh": "nu（平假名）"
+      },
+      "kata": {
+        "ja": "ヌ",
+        "zh": "nu（片假名）"
+      }
+    },
+    {
+      "id": "ne",
+      "roman": "ne",
+      "hira": {
+        "ja": "ね",
+        "zh": "ne（平假名）"
+      },
+      "kata": {
+        "ja": "ネ",
+        "zh": "ne（片假名）"
+      }
+    },
+    {
+      "id": "no",
+      "roman": "no",
+      "hira": {
+        "ja": "の",
+        "zh": "no（平假名）"
+      },
+      "kata": {
+        "ja": "ノ",
+        "zh": "no（片假名）"
+      }
+    },
+    {
+      "id": "ha",
+      "roman": "ha",
+      "hira": {
+        "ja": "は",
+        "zh": "ha（平假名）"
+      },
+      "kata": {
+        "ja": "ハ",
+        "zh": "ha（片假名）"
+      }
+    },
+    {
+      "id": "hi",
+      "roman": "hi",
+      "hira": {
+        "ja": "ひ",
+        "zh": "hi（平假名）"
+      },
+      "kata": {
+        "ja": "ヒ",
+        "zh": "hi（片假名）"
+      }
+    },
+    {
+      "id": "fu",
+      "roman": "fu",
+      "hira": {
+        "ja": "ふ",
+        "zh": "fu（平假名）"
+      },
+      "kata": {
+        "ja": "フ",
+        "zh": "fu（片假名）"
+      }
+    },
+    {
+      "id": "he",
+      "roman": "he",
+      "hira": {
+        "ja": "へ",
+        "zh": "he（平假名）"
+      },
+      "kata": {
+        "ja": "ヘ",
+        "zh": "he（片假名）"
+      }
+    },
+    {
+      "id": "ho",
+      "roman": "ho",
+      "hira": {
+        "ja": "ほ",
+        "zh": "ho（平假名）"
+      },
+      "kata": {
+        "ja": "ホ",
+        "zh": "ho（片假名）"
+      }
+    },
+    {
+      "id": "ma",
+      "roman": "ma",
+      "hira": {
+        "ja": "ま",
+        "zh": "ma（平假名）"
+      },
+      "kata": {
+        "ja": "マ",
+        "zh": "ma（片假名）"
+      }
+    },
+    {
+      "id": "mi",
+      "roman": "mi",
+      "hira": {
+        "ja": "み",
+        "zh": "mi（平假名）"
+      },
+      "kata": {
+        "ja": "ミ",
+        "zh": "mi（片假名）"
+      }
+    },
+    {
+      "id": "mu",
+      "roman": "mu",
+      "hira": {
+        "ja": "む",
+        "zh": "mu（平假名）"
+      },
+      "kata": {
+        "ja": "ム",
+        "zh": "mu（片假名）"
+      }
+    },
+    {
+      "id": "me",
+      "roman": "me",
+      "hira": {
+        "ja": "め",
+        "zh": "me（平假名）"
+      },
+      "kata": {
+        "ja": "メ",
+        "zh": "me（片假名）"
+      }
+    },
+    {
+      "id": "mo",
+      "roman": "mo",
+      "hira": {
+        "ja": "も",
+        "zh": "mo（平假名）"
+      },
+      "kata": {
+        "ja": "モ",
+        "zh": "mo（片假名）"
+      }
+    },
+    {
+      "id": "ya",
+      "roman": "ya",
+      "hira": {
+        "ja": "や",
+        "zh": "ya（平假名）"
+      },
+      "kata": {
+        "ja": "ヤ",
+        "zh": "ya（片假名）"
+      }
+    },
+    {
+      "id": "yu",
+      "roman": "yu",
+      "hira": {
+        "ja": "ゆ",
+        "zh": "yu（平假名）"
+      },
+      "kata": {
+        "ja": "ユ",
+        "zh": "yu（片假名）"
+      }
+    },
+    {
+      "id": "yo",
+      "roman": "yo",
+      "hira": {
+        "ja": "よ",
+        "zh": "yo（平假名）"
+      },
+      "kata": {
+        "ja": "ヨ",
+        "zh": "yo（片假名）"
+      }
+    },
+    {
+      "id": "ra",
+      "roman": "ra",
+      "hira": {
+        "ja": "ら",
+        "zh": "ra（平假名）"
+      },
+      "kata": {
+        "ja": "ラ",
+        "zh": "ra（片假名）"
+      }
+    },
+    {
+      "id": "ri",
+      "roman": "ri",
+      "hira": {
+        "ja": "り",
+        "zh": "ri（平假名）"
+      },
+      "kata": {
+        "ja": "リ",
+        "zh": "ri（片假名）"
+      }
+    },
+    {
+      "id": "ru",
+      "roman": "ru",
+      "hira": {
+        "ja": "る",
+        "zh": "ru（平假名）"
+      },
+      "kata": {
+        "ja": "ル",
+        "zh": "ru（片假名）"
+      }
+    },
+    {
+      "id": "re",
+      "roman": "re",
+      "hira": {
+        "ja": "れ",
+        "zh": "re（平假名）"
+      },
+      "kata": {
+        "ja": "レ",
+        "zh": "re（片假名）"
+      }
+    },
+    {
+      "id": "ro",
+      "roman": "ro",
+      "hira": {
+        "ja": "ろ",
+        "zh": "ro（平假名）"
+      },
+      "kata": {
+        "ja": "ロ",
+        "zh": "ro（片假名）"
+      }
+    },
+    {
+      "id": "wa",
+      "roman": "wa",
+      "hira": {
+        "ja": "わ",
+        "zh": "wa（平假名）"
+      },
+      "kata": {
+        "ja": "ワ",
+        "zh": "wa（片假名）"
+      }
+    },
+    {
+      "id": "wo",
+      "roman": "wo",
+      "hira": {
+        "ja": "を",
+        "zh": "wo（平假名）"
+      },
+      "kata": {
+        "ja": "ヲ",
+        "zh": "wo（片假名）"
+      }
+    },
+    {
+      "id": "n",
+      "roman": "n",
+      "hira": {
+        "ja": "ん",
+        "zh": "n（平假名）"
+      },
+      "kata": {
+        "ja": "ン",
+        "zh": "n（片假名）"
+      }
+    }
+  ]
+}

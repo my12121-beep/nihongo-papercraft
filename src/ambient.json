@@ -1,0 +1,729 @@
+{
+  "status": "draft_needs_japanese_review",
+  "dialogues": [
+    {
+      "actor_id": "tokyo-a01",
+      "region": "tokyo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "伊藤",
+          "ja": "出口をお探しですか。",
+          "zh": "您在找出口吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、出口はどこですか。",
+          "zh": "是的，出口在哪里？"
+        },
+        {
+          "speaker": "伊藤",
+          "ja": "出口はあちらです。",
+          "zh": "出口在那边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "tokyo-a02",
+      "region": "tokyo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "佐藤",
+          "ja": "ご予約はありますか。",
+          "zh": "您有预订吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、予約しています。",
+          "zh": "是的，我预订了。"
+        },
+        {
+          "speaker": "佐藤",
+          "ja": "お名前をお願いします。",
+          "zh": "请告诉我您的名字。"
+        }
+      ]
+    },
+    {
+      "actor_id": "tokyo-a03",
+      "region": "tokyo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "中村",
+          "ja": "お飲み物はいかがですか。",
+          "zh": "您要喝点什么吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "お水をください。",
+          "zh": "请给我水。"
+        },
+        {
+          "speaker": "中村",
+          "ja": "冷たいお水はこちらです。",
+          "zh": "冰水在这边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "tokyo-a04",
+      "region": "tokyo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "小林",
+          "ja": "雨の日は傘が必要ですね。",
+          "zh": "下雨天需要伞呢。"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "傘を持っていますか。",
+          "zh": "您带伞了吗？"
+        },
+        {
+          "speaker": "小林",
+          "ja": "はい、青い傘があります。",
+          "zh": "带了，我有一把蓝伞。"
+        }
+      ]
+    },
+    {
+      "actor_id": "kyoto-a01",
+      "region": "kyoto",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "美咲",
+          "ja": "お茶を飲みませんか。",
+          "zh": "要不要喝杯茶？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、お願いします。",
+          "zh": "好的，麻烦您了。"
+        },
+        {
+          "speaker": "美咲",
+          "ja": "こちらの席へどうぞ。",
+          "zh": "请到这边的座位。"
+        }
+      ]
+    },
+    {
+      "actor_id": "kyoto-a02",
+      "region": "kyoto",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "遥",
+          "ja": "お茶はお好きですか。",
+          "zh": "您喜欢喝茶吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、好きです。",
+          "zh": "是的，我喜欢。"
+        },
+        {
+          "speaker": "遥",
+          "ja": "温かいお茶をどうぞ。",
+          "zh": "请用热茶。"
+        }
+      ]
+    },
+    {
+      "actor_id": "kyoto-a03",
+      "region": "kyoto",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "优子",
+          "ja": "この通りは初めてですか。",
+          "zh": "您是第一次来这条街吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、初めてです。",
+          "zh": "是的，是第一次。"
+        },
+        {
+          "speaker": "优子",
+          "ja": "ゆっくり歩いてみてください。",
+          "zh": "请慢慢走走看看。"
+        }
+      ]
+    },
+    {
+      "actor_id": "kyoto-a04",
+      "region": "kyoto",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "花",
+          "ja": "お庭は静かですね。",
+          "zh": "庭院很安静呢。"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "写真を撮ってもいいですか。",
+          "zh": "可以拍照吗？"
+        },
+        {
+          "speaker": "花",
+          "ja": "はい、どうぞ。",
+          "zh": "可以，请拍吧。"
+        }
+      ]
+    },
+    {
+      "actor_id": "osaka-a01",
+      "region": "osaka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "健太",
+          "ja": "お腹がすきましたか。",
+          "zh": "您饿了吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、何か食べたいです。",
+          "zh": "是的，我想吃点东西。"
+        },
+        {
+          "speaker": "健太",
+          "ja": "この先に食堂がありますよ。",
+          "zh": "前面有一家食堂。"
+        }
+      ]
+    },
+    {
+      "actor_id": "osaka-a02",
+      "region": "osaka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "葵",
+          "ja": "何を召し上がりますか。",
+          "zh": "您想吃点什么？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "おすすめは何ですか。",
+          "zh": "有什么推荐？"
+        },
+        {
+          "speaker": "葵",
+          "ja": "今日はうどんがおすすめです。",
+          "zh": "今天推荐乌冬面。"
+        }
+      ]
+    },
+    {
+      "actor_id": "osaka-a03",
+      "region": "osaka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "大辅",
+          "ja": "お茶はいかがですか。",
+          "zh": "您要喝茶吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、お願いします。",
+          "zh": "好的，麻烦您了。"
+        },
+        {
+          "speaker": "大辅",
+          "ja": "少しお待ちください。",
+          "zh": "请稍等一下。"
+        }
+      ]
+    },
+    {
+      "actor_id": "osaka-a04",
+      "region": "osaka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "惠",
+          "ja": "買い物に行きますか。",
+          "zh": "您要去买东西吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、水を買いたいです。",
+          "zh": "是的，我想买水。"
+        },
+        {
+          "speaker": "惠",
+          "ja": "お店はあちらにあります。",
+          "zh": "商店在那边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "nara-a01",
+      "region": "nara",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "奈绪",
+          "ja": "鹿を見ましたか。",
+          "zh": "您看到鹿了吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、見ました。",
+          "zh": "是的，看到了。"
+        },
+        {
+          "speaker": "奈绪",
+          "ja": "近くでは静かにしてくださいね。",
+          "zh": "在它们附近请保持安静。"
+        }
+      ]
+    },
+    {
+      "actor_id": "nara-a02",
+      "region": "nara",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "真由",
+          "ja": "どちらへ行きたいですか。",
+          "zh": "您想去哪里？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "案内所へ行きたいです。",
+          "zh": "我想去咨询处。"
+        },
+        {
+          "speaker": "真由",
+          "ja": "案内所は右にあります。",
+          "zh": "咨询处在右边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "nara-a03",
+      "region": "nara",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "翔",
+          "ja": "この景色はどうですか。",
+          "zh": "您觉得这里的风景怎么样？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "とてもきれいですね。",
+          "zh": "非常漂亮呢。"
+        },
+        {
+          "speaker": "翔",
+          "ja": "あちらからも見えますよ。",
+          "zh": "从那边也能看到哦。"
+        }
+      ]
+    },
+    {
+      "actor_id": "nara-a04",
+      "region": "nara",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "修",
+          "ja": "写真を見せてもいいですか。",
+          "zh": "我可以给你看照片吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、見せてください。",
+          "zh": "好的，请给我看看。"
+        },
+        {
+          "speaker": "修",
+          "ja": "公園で撮りました。",
+          "zh": "这是在公园拍的。"
+        }
+      ]
+    },
+    {
+      "actor_id": "hiroshima-a01",
+      "region": "hiroshima",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "明",
+          "ja": "電車に乗りますか。",
+          "zh": "您要坐电车吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、駅はどこですか。",
+          "zh": "是的，车站在哪里？"
+        },
+        {
+          "speaker": "明",
+          "ja": "駅はこの先です。",
+          "zh": "车站就在前面。"
+        }
+      ]
+    },
+    {
+      "actor_id": "hiroshima-a02",
+      "region": "hiroshima",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "由纪",
+          "ja": "会場に行きますか。",
+          "zh": "您要去会场吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、入口はどこですか。",
+          "zh": "是的，入口在哪里？"
+        },
+        {
+          "speaker": "由纪",
+          "ja": "入口はあちらです。",
+          "zh": "入口在那边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "hiroshima-a03",
+      "region": "hiroshima",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "直树",
+          "ja": "メッセージを書きますか。",
+          "zh": "您想写留言吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、書きたいです。",
+          "zh": "是的，我想写。"
+        },
+        {
+          "speaker": "直树",
+          "ja": "こちらの机を使ってください。",
+          "zh": "请用这边的桌子。"
+        }
+      ]
+    },
+    {
+      "actor_id": "hiroshima-a04",
+      "region": "hiroshima",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "美保",
+          "ja": "窓口を探していますか。",
+          "zh": "您在找服务窗口吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、どこにありますか。",
+          "zh": "是的，它在哪里？"
+        },
+        {
+          "speaker": "美保",
+          "ja": "あの建物の中にあります。",
+          "zh": "在那栋建筑里面。"
+        }
+      ]
+    },
+    {
+      "actor_id": "fukuoka-a01",
+      "region": "fukuoka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "明日香",
+          "ja": "市場を見るのは初めてですか。",
+          "zh": "您是第一次逛这个市场吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、初めてです。",
+          "zh": "是的，是第一次。"
+        },
+        {
+          "speaker": "明日香",
+          "ja": "いろいろなお店がありますよ。",
+          "zh": "这里有各种各样的店哦。"
+        }
+      ]
+    },
+    {
+      "actor_id": "fukuoka-a02",
+      "region": "fukuoka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "亮",
+          "ja": "お土産をお探しですか。",
+          "zh": "您在找伴手礼吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、小さい箱はありますか。",
+          "zh": "是的，有小盒子吗？"
+        },
+        {
+          "speaker": "亮",
+          "ja": "はい、こちらにあります。",
+          "zh": "有，在这边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "fukuoka-a03",
+      "region": "fukuoka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "理惠",
+          "ja": "何を送りますか。",
+          "zh": "您要寄什么？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はがきを送りたいです。",
+          "zh": "我想寄明信片。"
+        },
+        {
+          "speaker": "理惠",
+          "ja": "こちらにお名前を書いてください。",
+          "zh": "请在这里写上姓名。"
+        }
+      ]
+    },
+    {
+      "actor_id": "fukuoka-a04",
+      "region": "fukuoka",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "美纪",
+          "ja": "果物はいかがですか。",
+          "zh": "要来点水果吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "これは何ですか。",
+          "zh": "这是什么？"
+        },
+        {
+          "speaker": "美纪",
+          "ja": "甘いみかんです。",
+          "zh": "这是甜橘子。"
+        }
+      ]
+    },
+    {
+      "actor_id": "sapporo-a01",
+      "region": "sapporo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "千寻",
+          "ja": "雪の景色はきれいですね。",
+          "zh": "雪景真漂亮呢。"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、とてもきれいですね。",
+          "zh": "是的，非常漂亮。"
+        },
+        {
+          "speaker": "千寻",
+          "ja": "暖かくして歩きましょう。",
+          "zh": "我们穿暖和些再走吧。"
+        }
+      ]
+    },
+    {
+      "actor_id": "sapporo-a02",
+      "region": "sapporo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "大地",
+          "ja": "暖かい服をお探しですか。",
+          "zh": "您在找保暖的衣服吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、コートはありますか。",
+          "zh": "是的，有外套吗？"
+        },
+        {
+          "speaker": "大地",
+          "ja": "こちらのコートはいかがですか。",
+          "zh": "这件外套怎么样？"
+        }
+      ]
+    },
+    {
+      "actor_id": "sapporo-a03",
+      "region": "sapporo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "杏",
+          "ja": "ここで休みませんか。",
+          "zh": "要不要在这里休息一下？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、温かい飲み物がほしいです。",
+          "zh": "好，我想喝点热饮。"
+        },
+        {
+          "speaker": "杏",
+          "ja": "飲み物はあちらにあります。",
+          "zh": "饮料在那边。"
+        }
+      ]
+    },
+    {
+      "actor_id": "sapporo-a04",
+      "region": "sapporo",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "诚",
+          "ja": "雪の写真を撮りましたか。",
+          "zh": "您拍雪景照片了吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "いいえ、これから撮ります。",
+          "zh": "还没有，我正准备拍。"
+        },
+        {
+          "speaker": "诚",
+          "ja": "いい写真が撮れるといいですね。",
+          "zh": "希望能拍到好照片。"
+        }
+      ]
+    },
+    {
+      "actor_id": "okinawa-a01",
+      "region": "okinawa",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "结衣",
+          "ja": "海を見に行きますか。",
+          "zh": "您要去看海吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、海はどこですか。",
+          "zh": "是的，海在哪里？"
+        },
+        {
+          "speaker": "结衣",
+          "ja": "この道をまっすぐ行ってください。",
+          "zh": "请沿这条路直走。"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "ありがとうございます。",
+          "zh": "谢谢。"
+        },
+        {
+          "speaker": "结衣",
+          "ja": "どういたしまして。",
+          "zh": "不客气。"
+        }
+      ]
+    },
+    {
+      "actor_id": "okinawa-a02",
+      "region": "okinawa",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "海斗",
+          "ja": "広場へ行きますか。",
+          "zh": "您要去广场吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、何かありますか。",
+          "zh": "是的，有什么活动吗？"
+        },
+        {
+          "speaker": "海斗",
+          "ja": "今日は広場でイベントがあります。",
+          "zh": "今天广场有活动。"
+        }
+      ]
+    },
+    {
+      "actor_id": "okinawa-a03",
+      "region": "okinawa",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "友美",
+          "ja": "旅行の写真を見ますか。",
+          "zh": "要看看旅行的照片吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、見たいです。",
+          "zh": "好，我想看看。"
+        },
+        {
+          "speaker": "友美",
+          "ja": "お気に入りの写真はどれですか。",
+          "zh": "您最喜欢哪张照片？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "海の写真です。楽しかったです。",
+          "zh": "是大海的照片。这趟很开心。"
+        },
+        {
+          "speaker": "友美",
+          "ja": "旅行、お疲れさまでした。",
+          "zh": "旅途辛苦了。"
+        }
+      ]
+    },
+    {
+      "actor_id": "okinawa-a04",
+      "region": "okinawa",
+      "status": "draft_needs_japanese_review",
+      "lines": [
+        {
+          "speaker": "玲奈",
+          "ja": "はがきを書いていますか。",
+          "zh": "您在写明信片吗？"
+        },
+        {
+          "speaker": "旅人",
+          "ja": "はい、友達に書いています。",
+          "zh": "是的，我在给朋友写。"
+        },
+        {
+          "speaker": "玲奈",
+          "ja": "わたしも書きたいです。",
+          "zh": "我也想写。"
+        }
+      ]
+    }
+  ]
+}

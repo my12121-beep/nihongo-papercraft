@@ -1,0 +1,1 @@
+export function summarizeFrames(samples){if(!samples.length)return null;const sorted=[...samples].sort((a,b)=>a-b),sum=samples.reduce((a,b)=>a+b,0),p95=sorted[Math.max(0,Math.ceil(sorted.length*.95)-1)];return {count:samples.length,seconds:sum/1000,averageFps:sum?1000*samples.length/sum:0,p95,slowPercent:100*samples.filter(x=>x>50).length/samples.length}}

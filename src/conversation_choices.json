@@ -1,0 +1,485 @@
+{
+  "status": "draft_needs_japanese_review",
+  "branches": [
+    {
+      "actor_id": "tokyo-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、ホテルを探しています。",
+        "zh": "不，我在找旅馆。"
+      },
+      "followup": {
+        "ja": "ホテルは駅の近くです。",
+        "zh": "旅馆在车站附近。"
+      },
+      "default_summary_zh": "询问出口",
+      "alternate_summary_zh": "询问旅馆",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、まだです。",
+        "zh": "没有，还没有预订。"
+      },
+      "followup": {
+        "ja": "空室を確認します。",
+        "zh": "我确认一下是否有空房。"
+      },
+      "default_summary_zh": "已预订",
+      "alternate_summary_zh": "询问空房",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "お茶をお願いします。",
+        "zh": "请给我茶。"
+      },
+      "followup": {
+        "ja": "お茶はこちらです。",
+        "zh": "茶在这边。"
+      },
+      "default_summary_zh": "要水",
+      "alternate_summary_zh": "要茶",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、忘れました。",
+        "zh": "没有，我忘带了。"
+      },
+      "followup": {
+        "ja": "それは大変ですね。",
+        "zh": "那可不方便呢。"
+      },
+      "default_summary_zh": "询问雨伞",
+      "alternate_summary_zh": "忘带雨伞",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "すみません、後でもいいですか。",
+        "zh": "不好意思，稍后可以吗？"
+      },
+      "followup": {
+        "ja": "はい、またいらしてください。",
+        "zh": "好的，欢迎您稍后再来。"
+      },
+      "default_summary_zh": "接受喝茶邀请",
+      "alternate_summary_zh": "约好稍后再来",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、とても好きです。",
+        "zh": "是的，我非常喜欢。"
+      },
+      "followup": {
+        "ja": "それはうれしいです。",
+        "zh": "那我很高兴。"
+      },
+      "default_summary_zh": "喜欢喝茶",
+      "alternate_summary_zh": "很喜欢茶",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、二回目です。",
+        "zh": "不是，这是第二次来。"
+      },
+      "followup": {
+        "ja": "また来てくださって、うれしいです。",
+        "zh": "很高兴您又来了。"
+      },
+      "default_summary_zh": "第一次来",
+      "alternate_summary_zh": "再次来访",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "ここで少し休みたいです。",
+        "zh": "我想在这里休息一下。"
+      },
+      "followup": {
+        "ja": "どうぞ、ゆっくりしてください。",
+        "zh": "请慢慢休息。"
+      },
+      "default_summary_zh": "询问拍照",
+      "alternate_summary_zh": "在庭院休息",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、今は大丈夫です。",
+        "zh": "不了，现在不用。"
+      },
+      "followup": {
+        "ja": "わかりました。よい旅を。",
+        "zh": "明白了，祝您旅途愉快。"
+      },
+      "default_summary_zh": "询问吃饭的地方",
+      "alternate_summary_zh": "暂时不吃东西",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "おにぎりはありますか。",
+        "zh": "有饭团吗？"
+      },
+      "followup": {
+        "ja": "はい、ありますよ。",
+        "zh": "有的。"
+      },
+      "default_summary_zh": "询问推荐",
+      "alternate_summary_zh": "询问饭团",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "お水をお願いします。",
+        "zh": "请给我水。"
+      },
+      "followup": {
+        "ja": "はい、お水ですね。",
+        "zh": "好的，要水是吧。"
+      },
+      "default_summary_zh": "要茶",
+      "alternate_summary_zh": "要水",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、食堂へ行きたいです。",
+        "zh": "不，我想去食堂。"
+      },
+      "followup": {
+        "ja": "食堂はこの先です。",
+        "zh": "食堂就在前面。"
+      },
+      "default_summary_zh": "去买水",
+      "alternate_summary_zh": "询问食堂",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、まだ見ていません。",
+        "zh": "还没有看到。"
+      },
+      "followup": {
+        "ja": "公園で探してみてください。",
+        "zh": "请在公园里找找看。"
+      },
+      "default_summary_zh": "聊起看到的鹿",
+      "alternate_summary_zh": "准备去公园找鹿",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "公園へ行きたいです。",
+        "zh": "我想去公园。"
+      },
+      "followup": {
+        "ja": "公園はあちらです。",
+        "zh": "公园在那边。"
+      },
+      "default_summary_zh": "去服务处",
+      "alternate_summary_zh": "去公园",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "ここで写真を撮りたいです。",
+        "zh": "我想在这里拍照。"
+      },
+      "followup": {
+        "ja": "いいですね。",
+        "zh": "好啊。"
+      },
+      "default_summary_zh": "欣赏风景",
+      "alternate_summary_zh": "想拍风景",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "公園の写真ですか。",
+        "zh": "是公园的照片吗？"
+      },
+      "followup": {
+        "ja": "うん、公園で撮ったよ。",
+        "zh": "嗯，是在公园拍的。"
+      },
+      "default_summary_zh": "看看照片",
+      "alternate_summary_zh": "询问照片地点",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、歩いて行きます。",
+        "zh": "不，我打算走过去。"
+      },
+      "followup": {
+        "ja": "道中、お気をつけて。",
+        "zh": "路上请多保重。"
+      },
+      "default_summary_zh": "询问电车站",
+      "alternate_summary_zh": "选择步行",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、何時からですか。",
+        "zh": "是的，几点开始？"
+      },
+      "followup": {
+        "ja": "案内板を見てみましょう。",
+        "zh": "我们看看告示牌吧。"
+      },
+      "default_summary_zh": "询问入口",
+      "alternate_summary_zh": "查看时间",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、どこに書きますか。",
+        "zh": "好的，写在哪里？"
+      },
+      "followup": {
+        "ja": "この紙にどうぞ。",
+        "zh": "请写在这张纸上。"
+      },
+      "default_summary_zh": "想写留言",
+      "alternate_summary_zh": "询问写在哪里",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、出口を探しています。",
+        "zh": "不，我在找出口。"
+      },
+      "followup": {
+        "ja": "出口はあちらです。",
+        "zh": "出口在那边。"
+      },
+      "default_summary_zh": "寻找窗口",
+      "alternate_summary_zh": "寻找出口",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、二回目です。",
+        "zh": "不是，这是第二次来。"
+      },
+      "followup": {
+        "ja": "また来てくださって、うれしいです。",
+        "zh": "很高兴您又来了。"
+      },
+      "default_summary_zh": "第一次逛市场",
+      "alternate_summary_zh": "再次来到市场",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、お菓子はありますか。",
+        "zh": "是的，有点心吗？"
+      },
+      "followup": {
+        "ja": "はい、お菓子もあります。",
+        "zh": "有，也有点心。"
+      },
+      "default_summary_zh": "询问小盒",
+      "alternate_summary_zh": "询问点心",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "手紙を送りたいです。",
+        "zh": "我想寄信。"
+      },
+      "followup": {
+        "ja": "はい、こちらへどうぞ。",
+        "zh": "好的，请到这边。"
+      },
+      "default_summary_zh": "寄明信片",
+      "alternate_summary_zh": "寄信",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "甘いものはありますか。",
+        "zh": "有甜的吗？"
+      },
+      "followup": {
+        "ja": "はい、みかんはいかがですか。",
+        "zh": "有，橘子怎么样？"
+      },
+      "default_summary_zh": "询问水果",
+      "alternate_summary_zh": "寻找甜的水果",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "寒いですが、きれいですね。",
+        "zh": "虽然冷，不过很漂亮呢。"
+      },
+      "followup": {
+        "ja": "温かい場所で休みましょう。",
+        "zh": "我们去暖和的地方休息吧。"
+      },
+      "default_summary_zh": "欣赏雪景",
+      "alternate_summary_zh": "商量去暖和的地方",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、暖かい手袋はありますか。",
+        "zh": "是的，有暖和的手套吗？"
+      },
+      "followup": {
+        "ja": "手袋はこちらです。",
+        "zh": "手套在这边。"
+      },
+      "default_summary_zh": "询问外套",
+      "alternate_summary_zh": "询问手套",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、少し休みましょう。",
+        "zh": "好，我们休息一下吧。"
+      },
+      "followup": {
+        "ja": "こちらの席へどうぞ。",
+        "zh": "请到这边的座位。"
+      },
+      "default_summary_zh": "寻找热饮",
+      "alternate_summary_zh": "在室内休息",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、撮りました。",
+        "zh": "是的，拍了。"
+      },
+      "followup": {
+        "ja": "あとで見せてください。",
+        "zh": "之后请给我看看。"
+      },
+      "default_summary_zh": "准备拍照",
+      "alternate_summary_zh": "已经拍照",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a01",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "いいえ、広場へ行きたいです。",
+        "zh": "不，我想去广场。"
+      },
+      "followup": {
+        "ja": "広場はあちらです。",
+        "zh": "广场在那边。"
+      },
+      "default_summary_zh": "询问海边的方向",
+      "alternate_summary_zh": "询问广场的方向",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a02",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、何時からですか。",
+        "zh": "是的，几点开始？"
+      },
+      "followup": {
+        "ja": "案内板を見てみましょう。",
+        "zh": "我们看看告示牌吧。"
+      },
+      "default_summary_zh": "询问活动",
+      "alternate_summary_zh": "查看活动时间",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a03",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、一緒に見ましょう。",
+        "zh": "好，一起看吧。"
+      },
+      "followup": {
+        "ja": "楽しかったですね。",
+        "zh": "这趟旅程真开心呢。"
+      },
+      "default_summary_zh": "看看照片",
+      "alternate_summary_zh": "一起回忆旅行",
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a04",
+      "alternate": {
+        "speaker": "旅人",
+        "ja": "はい、家族に書いています。",
+        "zh": "是的，我在给家人写。"
+      },
+      "followup": {
+        "ja": "きっと喜びますね。",
+        "zh": "他们一定会很高兴。"
+      },
+      "default_summary_zh": "写给朋友",
+      "alternate_summary_zh": "写给家人",
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}

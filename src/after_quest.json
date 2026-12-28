@@ -1,0 +1,324 @@
+{
+  "dialogues": [
+    {
+      "actor_id": "tokyo-a01",
+      "quest_id": "tokyo-m03",
+      "line": {
+        "speaker": "伊藤",
+        "ja": "旅館が見つかってよかったですね。",
+        "zh": "找到旅馆真是太好了。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a02",
+      "quest_id": "tokyo-m03",
+      "line": {
+        "speaker": "佐藤",
+        "ja": "東京での滞在を楽しんでください。",
+        "zh": "祝您在东京住得愉快。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a03",
+      "quest_id": "tokyo-m03",
+      "line": {
+        "speaker": "中村",
+        "ja": "旅のお買い物はできましたか。",
+        "zh": "旅途用品都买齐了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "tokyo-a04",
+      "quest_id": "tokyo-m03",
+      "line": {
+        "speaker": "小林",
+        "ja": "また東京を歩いてみてください。",
+        "zh": "请再来东京走走。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a01",
+      "quest_id": "kyoto-m03",
+      "line": {
+        "speaker": "美咲",
+        "ja": "お茶の時間は楽しかったですか。",
+        "zh": "喝茶的时光愉快吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a02",
+      "quest_id": "kyoto-m03",
+      "line": {
+        "speaker": "遥",
+        "ja": "あの通りの景色は素敵でしたね。",
+        "zh": "那条街的风景很美呢。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a03",
+      "quest_id": "kyoto-m03",
+      "line": {
+        "speaker": "优子",
+        "ja": "またこの通りを歩いてくださいね。",
+        "zh": "请再来这条街走走。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "kyoto-a04",
+      "quest_id": "kyoto-m03",
+      "line": {
+        "speaker": "花",
+        "ja": "お庭でもゆっくりしてくださいね。",
+        "zh": "也请在庭院里慢慢休息。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a01",
+      "quest_id": "osaka-m03",
+      "line": {
+        "speaker": "健太",
+        "ja": "食堂は楽しめましたか。",
+        "zh": "在食堂吃得开心吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a02",
+      "quest_id": "osaka-m03",
+      "line": {
+        "speaker": "葵",
+        "ja": "お食事はいかがでしたか。",
+        "zh": "这顿饭您觉得怎么样？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a03",
+      "quest_id": "osaka-m03",
+      "line": {
+        "speaker": "大辅",
+        "ja": "またお茶を飲みに来てください。",
+        "zh": "请再来喝茶。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "osaka-a04",
+      "quest_id": "osaka-m03",
+      "line": {
+        "speaker": "惠",
+        "ja": "買い物を楽しんでくださいね。",
+        "zh": "祝您购物愉快。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a01",
+      "quest_id": "nara-m03",
+      "line": {
+        "speaker": "奈绪",
+        "ja": "集合場所は見つかりましたか。",
+        "zh": "找到集合地点了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a02",
+      "quest_id": "nara-m03",
+      "line": {
+        "speaker": "真由",
+        "ja": "公園の散歩はいかがでしたか。",
+        "zh": "在公园散步感觉怎么样？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a03",
+      "quest_id": "nara-m03",
+      "line": {
+        "speaker": "翔",
+        "ja": "いい景色を見つけましたか。",
+        "zh": "找到喜欢的风景了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "nara-a04",
+      "quest_id": "nara-m03",
+      "line": {
+        "speaker": "修",
+        "ja": "写真、うまく撮れたかな。",
+        "zh": "照片拍得怎么样？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a01",
+      "quest_id": "hiroshima-m03",
+      "line": {
+        "speaker": "明",
+        "ja": "電車での移動はどうでしたか。",
+        "zh": "坐电车的旅途怎么样？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a02",
+      "quest_id": "hiroshima-m03",
+      "line": {
+        "speaker": "由纪",
+        "ja": "メッセージを見てくれて、ありがとう。",
+        "zh": "谢谢你看了这些留言。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a03",
+      "quest_id": "hiroshima-m03",
+      "line": {
+        "speaker": "直树",
+        "ja": "またメッセージを読みに来てください。",
+        "zh": "请再来看留言。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "hiroshima-a04",
+      "quest_id": "hiroshima-m03",
+      "line": {
+        "speaker": "美保",
+        "ja": "窓口は見つかりましたか。",
+        "zh": "找到服务窗口了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a01",
+      "quest_id": "fukuoka-m03",
+      "line": {
+        "speaker": "明日香",
+        "ja": "市場にはまだいろいろなお店がありますよ。",
+        "zh": "市场里还有各种各样的店。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a02",
+      "quest_id": "fukuoka-m03",
+      "line": {
+        "speaker": "亮",
+        "ja": "贈り物、喜んでもらえるといいですね。",
+        "zh": "希望收到礼物的朋友会喜欢。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a03",
+      "quest_id": "fukuoka-m03",
+      "line": {
+        "speaker": "理惠",
+        "ja": "お手紙が届くといいですね。",
+        "zh": "希望信能顺利送达。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "fukuoka-a04",
+      "quest_id": "fukuoka-m03",
+      "line": {
+        "speaker": "美纪",
+        "ja": "また果物を見に来てください。",
+        "zh": "请再来看看水果。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a01",
+      "quest_id": "sapporo-m03",
+      "line": {
+        "speaker": "千寻",
+        "ja": "今日は中で暖かく過ごしましょう。",
+        "zh": "今天就在室内暖和地度过吧。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a02",
+      "quest_id": "sapporo-m03",
+      "line": {
+        "speaker": "大地",
+        "ja": "暖かい服でお出かけくださいね。",
+        "zh": "出门请穿暖和一点。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a03",
+      "quest_id": "sapporo-m03",
+      "line": {
+        "speaker": "杏",
+        "ja": "休憩はできましたか。",
+        "zh": "休息好了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "sapporo-a04",
+      "quest_id": "sapporo-m03",
+      "line": {
+        "speaker": "诚",
+        "ja": "雪の景色はどうでしたか。",
+        "zh": "雪景怎么样？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a01",
+      "quest_id": "okinawa-m03",
+      "line": {
+        "speaker": "结衣",
+        "ja": "海の景色を楽しめましたか。",
+        "zh": "海边的景色看得开心吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a02",
+      "quest_id": "okinawa-m03",
+      "line": {
+        "speaker": "海斗",
+        "ja": "イベントは楽しかったですか。",
+        "zh": "活动愉快吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a03",
+      "quest_id": "okinawa-m03",
+      "line": {
+        "speaker": "友美",
+        "ja": "旅行の思い出が増えましたね。",
+        "zh": "旅行的回忆又增加了呢。"
+      },
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "actor_id": "okinawa-a04",
+      "quest_id": "okinawa-m03",
+      "line": {
+        "speaker": "玲奈",
+        "ja": "はがき、書けたかな。",
+        "zh": "明信片写好了吗？"
+      },
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}

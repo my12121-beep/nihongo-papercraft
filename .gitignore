@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.local/
+papercraft-lab/review/
+.env*
+.DS_Store
+*.db*
+*.sqlite*
+*.pem
+*.key
+*.log
+public/voice/*
+!public/voice/manifest.json

@@ -1,0 +1,295 @@
+{
+  "status": "draft_needs_japanese_review",
+  "choices": [
+    {
+      "quest_id": "tokyo-m02",
+      "prompt_zh": "向前台出示哪一项？",
+      "options": [
+        {
+          "id": "menu",
+          "ja": "メニュー",
+          "zh": "菜单",
+          "accepted": false,
+          "feedback_zh": "菜单用于点餐；前台要的是预订确认单。"
+        },
+        {
+          "id": "booking",
+          "ja": "予約確認書",
+          "zh": "预订确认单",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "kyoto-m01",
+      "prompt_zh": "茶屋体验是什么时候开始？",
+      "options": [
+        {
+          "id": "afternoon",
+          "ja": "午後二時",
+          "zh": "下午两点",
+          "accepted": true
+        },
+        {
+          "id": "morning",
+          "ja": "午前三時",
+          "zh": "凌晨三点",
+          "accepted": false,
+          "feedback_zh": "请留意「午後」是下午，「午前」是上午。"
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "osaka-m03",
+      "prompt_zh": "账单金额是多少？",
+      "options": [
+        {
+          "id": "five-hundred",
+          "ja": "五百円",
+          "zh": "五百日元",
+          "accepted": false,
+          "feedback_zh": "再听一遍金额，注意「八百」和「五百」的区别。"
+        },
+        {
+          "id": "eight-hundred",
+          "ja": "八百円",
+          "zh": "八百日元",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "nara-m01",
+      "prompt_zh": "两条路都能去公园，你想选哪一条？",
+      "options": [
+        {
+          "id": "short",
+          "ja": "近い道",
+          "zh": "近路",
+          "accepted": true,
+          "follow_ja": "近い道を行きましょう。",
+          "follow_zh": "我们走近路吧。"
+        },
+        {
+          "id": "scenic",
+          "ja": "景色のいい道",
+          "zh": "风景好的路",
+          "accepted": true,
+          "follow_ja": "景色のいい道を行きましょう。",
+          "follow_zh": "我们走风景好的路吧。"
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "hiroshima-m01",
+      "prompt_zh": "会场开放时间是哪一项？",
+      "options": [
+        {
+          "id": "ten-to-five",
+          "ja": "十時から五時まで",
+          "zh": "十点到五点",
+          "accepted": true
+        },
+        {
+          "id": "eight-to-nine",
+          "ja": "八時から九時まで",
+          "zh": "八点到九点",
+          "accepted": false,
+          "feedback_zh": "「から」表示开始，「まで」表示结束；再听听告示。"
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "fukuoka-m02",
+      "prompt_zh": "旅伴觉得大盒子太大，应选哪一个？",
+      "options": [
+        {
+          "id": "large",
+          "ja": "大きい箱",
+          "zh": "大盒子",
+          "accepted": false,
+          "feedback_zh": "旅伴想找更小的替代品，再看看「小さい」。"
+        },
+        {
+          "id": "small",
+          "ja": "小さい箱",
+          "zh": "小盒子",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "sapporo-m02",
+      "prompt_zh": "在雪天需要哪件保暖衣物？",
+      "options": [
+        {
+          "id": "coat",
+          "ja": "コート",
+          "zh": "外套",
+          "accepted": true
+        },
+        {
+          "id": "sandals",
+          "ja": "サンダル",
+          "zh": "凉鞋",
+          "accepted": false,
+          "feedback_zh": "凉鞋不保暖；可以再听听店员推荐了什么。"
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "okinawa-m02",
+      "prompt_zh": "活动的集合时间是哪一项？",
+      "options": [
+        {
+          "id": "morning",
+          "ja": "午前三時",
+          "zh": "凌晨三点",
+          "accepted": false,
+          "feedback_zh": "再确认「午後」和「午前」，集合时间在下午。"
+        },
+        {
+          "id": "afternoon",
+          "ja": "午後三時",
+          "zh": "下午三点",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "kyoto-s01",
+      "prompt_zh": "根据营业告示，店铺几点开始营业？",
+      "show_hint": true,
+      "options": [
+        {
+          "id": "eight",
+          "ja": "八時",
+          "zh": "八点",
+          "accepted": false,
+          "feedback_zh": "请再听一遍：十時是十点，八時是八点。"
+        },
+        {
+          "id": "ten",
+          "ja": "十時",
+          "zh": "十点",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "osaka-m01",
+      "prompt_zh": "同行者想要哪一种饮料？",
+      "show_hint": true,
+      "options": [
+        {
+          "id": "water",
+          "ja": "水",
+          "zh": "水",
+          "accepted": false,
+          "feedback_zh": "再听一听：お茶是茶，水是水。"
+        },
+        {
+          "id": "tea",
+          "ja": "お茶",
+          "zh": "茶",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "hiroshima-m02",
+      "prompt_zh": "根据提示，乘坐什么前往会场附近？",
+      "show_hint": true,
+      "options": [
+        {
+          "id": "bicycle",
+          "ja": "自転車",
+          "zh": "自行车",
+          "accepted": false,
+          "feedback_zh": "请留意提示里的「電車」：电车。"
+        },
+        {
+          "id": "train",
+          "ja": "電車",
+          "zh": "电车",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "okinawa-s02",
+      "prompt_zh": "想在明信片上表达感谢，应该写哪一句？",
+      "show_hint": true,
+      "options": [
+        {
+          "id": "goodbye",
+          "ja": "さようなら。",
+          "zh": "再见。",
+          "accepted": false,
+          "feedback_zh": "「さようなら」是道别；表达感谢可以用「ありがとう」。"
+        },
+        {
+          "id": "thanks",
+          "ja": "ありがとう。",
+          "zh": "谢谢。",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "fukuoka-m01",
+      "prompt_zh": "两家店都看过了，想为朋友选哪一份礼物？",
+      "after_collection": true,
+      "options": [
+        {
+          "id": "gift-tea",
+          "ja": "お茶",
+          "zh": "茶",
+          "accepted": true
+        },
+        {
+          "id": "gift-sweets",
+          "ja": "お菓子",
+          "zh": "点心",
+          "accepted": true
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "quest_id": "osaka-m02",
+      "prompt_zh": "想点哪一道蔬菜料理？",
+      "options": [
+        {
+          "id": "vegetable-udon",
+          "ja": "野菜のうどん",
+          "zh": "蔬菜乌冬面",
+          "accepted": true,
+          "follow_ja": "野菜のうどんですね。",
+          "follow_zh": "您要蔬菜乌冬面，对吧。"
+        },
+        {
+          "id": "vegetable-rice",
+          "ja": "野菜のおにぎり",
+          "zh": "蔬菜饭团",
+          "accepted": true,
+          "follow_ja": "野菜のおにぎりですね。",
+          "follow_zh": "您要蔬菜饭团，对吧。"
+        }
+      ],
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}

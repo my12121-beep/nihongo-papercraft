@@ -1,0 +1,607 @@
+{
+  "items": [
+    {
+      "id": "lex-1b65a0cb82d2",
+      "region": "tokyo",
+      "surface": "買う",
+      "forms": [
+        "買います",
+        "買いたい",
+        "買って",
+        "買いました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-291f4439ec65",
+      "region": "tokyo",
+      "surface": "探す",
+      "forms": [
+        "探しています",
+        "探します",
+        "探して",
+        "探しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-032ac6757485",
+      "region": "kyoto",
+      "surface": "始まる",
+      "forms": [
+        "始まります",
+        "始まって",
+        "始まりました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-04839eb6ea54",
+      "region": "kyoto",
+      "surface": "終わる",
+      "forms": [
+        "終わります",
+        "終わって",
+        "終わりました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-f80413455c15",
+      "region": "kyoto",
+      "surface": "用意する",
+      "forms": [
+        "用意します",
+        "用意しましょう",
+        "用意しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-385cc0d9ee98",
+      "region": "kyoto",
+      "surface": "見る",
+      "forms": [
+        "見ます",
+        "見て",
+        "見ました",
+        "見たい"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-1920bee7857b",
+      "region": "kyoto",
+      "surface": "座る",
+      "forms": [
+        "座ります",
+        "座って",
+        "座りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-dcd3acd6b659",
+      "region": "kyoto",
+      "surface": "飲む",
+      "forms": [
+        "飲みます",
+        "飲みましょう",
+        "飲んで",
+        "飲みたい"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-559be5d48c31",
+      "region": "kyoto",
+      "surface": "変更する",
+      "forms": [
+        "変更します",
+        "変更できます",
+        "変更しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-ec4fa4315542",
+      "region": "osaka",
+      "surface": "食べる",
+      "forms": [
+        "食べます",
+        "食べたい",
+        "食べて",
+        "食べました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-cbc44d67ceca",
+      "region": "osaka",
+      "surface": "選ぶ",
+      "forms": [
+        "選びます",
+        "選んで",
+        "選びました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-0cf1ddb0a86d",
+      "region": "osaka",
+      "surface": "払う",
+      "forms": [
+        "払います",
+        "払って",
+        "払いました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-a76603aae6e4",
+      "region": "nara",
+      "surface": "歩く",
+      "forms": [
+        "歩きます",
+        "歩いて",
+        "歩きましょう"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-1bb0b798aa2a",
+      "region": "nara",
+      "surface": "曲がる",
+      "forms": [
+        "曲がります",
+        "曲がって"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-4397422fc9fb",
+      "region": "nara",
+      "surface": "行く",
+      "forms": [
+        "行きます",
+        "行きたい",
+        "行って",
+        "行った"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-bc01756b4d89",
+      "region": "nara",
+      "surface": "来る",
+      "forms": [
+        "来ます",
+        "来て",
+        "来ました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-2793645cdcc0",
+      "region": "nara",
+      "surface": "戻る",
+      "forms": [
+        "戻ります",
+        "戻って"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-f024ec5e9eea",
+      "region": "nara",
+      "surface": "着く",
+      "forms": [
+        "着きます",
+        "着きました",
+        "着いて",
+        "着いたら"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-6f30c5c5938f",
+      "region": "nara",
+      "surface": "待つ",
+      "forms": [
+        "待ちます",
+        "待って"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-40179481fcf6",
+      "region": "nara",
+      "surface": "会う",
+      "forms": [
+        "会います",
+        "会いましょう",
+        "会って"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-9e0eeba39759",
+      "region": "hiroshima",
+      "surface": "乗る",
+      "forms": [
+        "乗ります",
+        "乗って",
+        "乗りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-2438f15019e7",
+      "region": "hiroshima",
+      "surface": "降りる",
+      "forms": [
+        "降ります",
+        "降りて",
+        "降りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-56dc4d647d8b",
+      "region": "hiroshima",
+      "surface": "開く",
+      "forms": [
+        "開きます",
+        "開いて",
+        "開きました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-47246131f042",
+      "region": "hiroshima",
+      "surface": "閉まる",
+      "forms": [
+        "閉まります",
+        "閉まって",
+        "閉まりました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-24f188a06d2c",
+      "region": "hiroshima",
+      "surface": "読む",
+      "forms": [
+        "読みます",
+        "読んで",
+        "読みました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-d34997e828cb",
+      "region": "hiroshima",
+      "surface": "書く",
+      "forms": [
+        "書きます",
+        "書いて",
+        "書きました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-0cc46aeaf124",
+      "region": "hiroshima",
+      "surface": "伝える",
+      "forms": [
+        "伝えます",
+        "伝えて",
+        "伝えました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-64da6681bb73",
+      "region": "fukuoka",
+      "surface": "比べる",
+      "forms": [
+        "比べます",
+        "比べて",
+        "比べました",
+        "比べましょう"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-33d9e537aeac",
+      "region": "fukuoka",
+      "surface": "送る",
+      "forms": [
+        "送ります",
+        "送りたい",
+        "送って",
+        "送りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-9f9483df0196",
+      "region": "fukuoka",
+      "surface": "届く",
+      "forms": [
+        "届きます",
+        "届いて",
+        "届きました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-ac61ad41df92",
+      "region": "fukuoka",
+      "surface": "包む",
+      "forms": [
+        "包みます",
+        "包んで",
+        "包みました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-777161023023",
+      "region": "sapporo",
+      "surface": "降る",
+      "forms": [
+        "降ります",
+        "降っています",
+        "降って",
+        "降りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-8298c6a732a7",
+      "region": "sapporo",
+      "surface": "着る",
+      "forms": [
+        "着ます",
+        "着て",
+        "着ましょう",
+        "着ました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-652389c8b74f",
+      "region": "sapporo",
+      "surface": "履く",
+      "forms": [
+        "履きます",
+        "履いて",
+        "履きました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-82c2dce98817",
+      "region": "sapporo",
+      "surface": "試着する",
+      "forms": [
+        "試着します",
+        "試着して",
+        "試着しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-acc3dd26ba1e",
+      "region": "sapporo",
+      "surface": "休む",
+      "forms": [
+        "休みます",
+        "休みましょう",
+        "休みませんか",
+        "休んで"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-536e42da8b84",
+      "region": "sapporo",
+      "surface": "続ける",
+      "forms": [
+        "続けます",
+        "続けて",
+        "続けました",
+        "続けましょう"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-dcfa870c8a53",
+      "region": "sapporo",
+      "surface": "変える",
+      "forms": [
+        "変えます",
+        "変えて",
+        "変えました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-6e85ad632e4b",
+      "region": "okinawa",
+      "surface": "集まる",
+      "forms": [
+        "集まります",
+        "集まって",
+        "集まりました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-1d1ccba16b10",
+      "region": "okinawa",
+      "surface": "参加する",
+      "forms": [
+        "参加します",
+        "参加して",
+        "参加しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-79261a065ba5",
+      "region": "okinawa",
+      "surface": "始める",
+      "forms": [
+        "始めます",
+        "始めて",
+        "始めました",
+        "始めましょう"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-19dc754d2746",
+      "region": "okinawa",
+      "surface": "手伝う",
+      "forms": [
+        "手伝います",
+        "手伝って",
+        "手伝いました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-da2a8ecbb53b",
+      "region": "okinawa",
+      "surface": "楽しむ",
+      "forms": [
+        "楽しみます",
+        "楽しんで",
+        "楽しみました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-f6ea2324ad30",
+      "region": "okinawa",
+      "surface": "手紙を書く",
+      "forms": [
+        "手紙を書きます",
+        "手紙を書いて",
+        "手紙を書きました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-02951ce2b40a",
+      "region": "okinawa",
+      "surface": "わかる",
+      "forms": [
+        "わかります",
+        "わかりました",
+        "わかって"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-d8a0261581dc",
+      "region": "okinawa",
+      "surface": "聞く",
+      "forms": [
+        "聞きます",
+        "聞いて",
+        "聞きました",
+        "聞いた"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-0b969a8c0944",
+      "region": "okinawa",
+      "surface": "話す",
+      "forms": [
+        "話します",
+        "話して",
+        "話しました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-de83de37aff5",
+      "region": "okinawa",
+      "surface": "教える",
+      "forms": [
+        "教えます",
+        "教えて",
+        "教えました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-0ec838cc07ea",
+      "region": "okinawa",
+      "surface": "覚える",
+      "forms": [
+        "覚えます",
+        "覚えて",
+        "覚えました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-53c63c8d3e25",
+      "region": "okinawa",
+      "surface": "忘れる",
+      "forms": [
+        "忘れます",
+        "忘れて",
+        "忘れました",
+        "忘れない"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-1bbab8467234",
+      "region": "okinawa",
+      "surface": "思う",
+      "forms": [
+        "思います",
+        "思って",
+        "思いました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-944f21154c78",
+      "region": "okinawa",
+      "surface": "帰る",
+      "forms": [
+        "帰ります",
+        "帰って",
+        "帰りました"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-8f13044ec59d",
+      "region": "sapporo",
+      "surface": "傘をさす",
+      "forms": [
+        "傘をさしましょう"
+      ],
+      "status": "draft_needs_japanese_review"
+    },
+    {
+      "id": "lex-7819c17897e7",
+      "region": "sapporo",
+      "surface": "弱い",
+      "forms": [
+        "弱ければ"
+      ],
+      "status": "draft_needs_japanese_review"
+    }
+  ]
+}
